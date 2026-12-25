@@ -94,7 +94,6 @@ function StockRow({ item, drinksWaiting, onEdit }: { item: StockItem; drinksWait
     item.kind === 'bottle' ? setBottleStock(item.id, status) : answerPantry(item.id, status);
   const detail = [
     item.type,
-    item.unconfirmed && 'Unconfirmed',
     drinksWaiting && (drinksWaiting === 1 ? '1 drink needs it' : `${drinksWaiting} drinks need it`),
   ].filter(Boolean).join(', ');
   const label = <><strong>{item.name}</strong>{detail && <span className="hint">{detail}</span>}</>;

@@ -58,9 +58,6 @@ export function BottleSheet({ bottle, onClose }: { bottle: Bottle | null; onClos
       <form className="sheet-form" onSubmit={save}>
         <div className="sheet-body">
           <h2 id="bottle-sheet">{bottle ? 'Edit bottle' : 'Add a bottle'}</h2>
-          {bottle?.needsReview && (
-            <p className="notice">{bottle.reviewQuestion ?? 'This bottle was identified from a photo.'} Saving confirms it.</p>
-          )}
           <label className="field">
             <span>Name on the label</span>
             <input value={name} onChange={(e) => setName(e.target.value)} required autoComplete="off" />

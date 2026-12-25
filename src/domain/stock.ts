@@ -11,7 +11,6 @@ export interface StockItem {
   type: string | null;
   category: Ingredient['category'];
   status: PantryItem['status'];
-  unconfirmed: boolean;
   searchText: string;
 }
 
@@ -32,7 +31,6 @@ export function stockItems({ bottles, pantry, ingredients }: Pick<BarFile, 'bott
         type: type && !normalize(b.name).includes(normalize(type)) ? type : null,
         category: byId.get(b.ingredientId)?.category ?? 'pantry' as const,
         status: b.status === 'in-stock' ? 'have' as const : 'out' as const,
-        unconfirmed: b.needsReview,
         searchText: text(b.ingredientId, b.name, b.brand),
       };
     }),
@@ -43,7 +41,6 @@ export function stockItems({ bottles, pantry, ingredients }: Pick<BarFile, 'bott
       type: null,
       category: byId.get(p.ingredientId)?.category ?? 'pantry' as const,
       status: p.status,
-      unconfirmed: false,
       searchText: text(p.ingredientId),
     })),
   ];

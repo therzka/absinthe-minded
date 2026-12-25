@@ -29,10 +29,6 @@ test('finds pantry items, ignoring accents and apostrophes', () => {
   expect(names("maker's")).toEqual(['Maker’s Mark']);
 });
 
-test('marks bottles nobody has confirmed', () => {
-  expect(stockItems(freshSeed()).find((i) => i.id === 'bulleit')?.unconfirmed).toBe(true);
-});
-
 test('knows which part of the bar an item belongs to', () => {
   const items = stockItems(freshSeed());
   expect(items.find((i) => i.id === 'midori')?.category).toBe('liqueur');

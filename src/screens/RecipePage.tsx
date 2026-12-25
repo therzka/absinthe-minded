@@ -162,7 +162,7 @@ function IngredientLine({ line }: { line: PourLine }) {
   const name = nameOf(ingredients, line.ingredientId);
   const using = nameOf(ingredients, match.usingIngredientId);
   const standsIn = match.usingIngredientId !== line.ingredientId;
-  const pour = bottle && `${bottle.name}${bottle.needsReview ? ' (unconfirmed)' : ''}`;
+  const pour = bottle?.name;
 
   // Having an ingredient is the normal case, so it goes without saying. Only what needs action gets a status.
   const status = {

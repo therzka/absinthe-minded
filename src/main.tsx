@@ -4,6 +4,7 @@ import seed from '../bar-data.json';
 import { App } from './App';
 import { openBarStore, type BarStore } from './data';
 import { openSharedStore, type ArtifactDb } from './data/sharedStore';
+import { withPlainNames } from './domain/names';
 import '@fontsource/shrikhand';
 import '@fontsource-variable/karla';
 import './styles.css';
@@ -38,9 +39,10 @@ function openLocalStore(): BarStore {
   };
 }
 
-const store = import.meta.env.MODE === 'artifact'
+const saved = import.meta.env.MODE === 'artifact'
   ? openSharedStore(seed, REMOVED_RECIPES, async () => (await window.claude?.use('db')) ?? null)
   : openLocalStore();
+const store: BarStore = { ...saved, watch: (next, error) => saved.watch((data) => next(withPlainNames(data)), error) };
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
