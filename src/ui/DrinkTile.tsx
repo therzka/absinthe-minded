@@ -4,6 +4,7 @@ import type { Recipe } from '../domain/schema';
 import { useBar } from './BarContext';
 import type { DrinkColors } from './color';
 import { FlavorPills } from './FlavorPills';
+import { Heart } from './Heart';
 import { Glass } from './Glass';
 import { blockerText, StatusIcon, STATUS_WORD } from './status';
 
@@ -17,13 +18,16 @@ export function drinkStyle(recipe: Recipe, backdrops: Map<string, DrinkColors>):
 
 /** `showStatus` is for lists that include drinks you cannot make yet. */
 export function DrinkTile({ recipe, showStatus = false }: { recipe: Recipe; showStatus?: boolean }) {
-  const { matches, ingredients, backdrops } = useBar();
+  const { matches, ingredients, backdrops, favorites } = useBar();
   const match = matches.get(recipe.id)!;
 
   return (
     <li>
       <Link className="tile" to={`/drinks/${recipe.id}`} style={drinkStyle(recipe, backdrops)}>
-        <span className="tile-name">{recipe.name}</span>
+        <span className="tile-name">
+          {recipe.name}
+          {favorites.has(recipe.id) && <> <Heart filled /><span className="visually-hidden">Favorite</span></>}
+        </span>
         <FlavorPills recipe={recipe} />
         <Glass recipe={recipe} ingredients={ingredients} />
         {(showStatus || recipe.testStatus === 'untested') && (

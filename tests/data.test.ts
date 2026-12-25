@@ -75,6 +75,23 @@ test('a pantry answer is saved and survives a reload', async () => {
   expect(pantry.find((p) => p.ingredientId === 'lime-juice')).toMatchObject({ status: 'have', onShoppingList: true });
 });
 
+test('a favorite is saved without losing the rating or notes', async () => {
+  await store.setFavorite('daiquiri', true);
+  await store.replaceAll({
+    ...(await store.readAll()),
+    recipeUserData: [{ recipeId: 'negroni', favorite: false, rating: 5, personalNotes: 'Extra peel' }],
+  });
+  await store.setFavorite('negroni', true);
+  await store.setFavorite('daiquiri', true);
+  await store.setFavorite('daiquiri', false);
+  reload();
+  expect((await store.readAll()).recipeUserData).toEqual([
+    { recipeId: 'negroni', favorite: true, rating: 5, personalNotes: 'Extra peel' },
+    { recipeId: 'daiquiri', favorite: false, rating: null, personalNotes: '' },
+  ]);
+  await expect(store.setFavorite('nope', true)).rejects.toThrow('nope');
+});
+
 test('a pantry answer for an item that does not exist fails loudly', async () => {
   await expect(store.setPantryStatus('nope', 'have')).rejects.toThrow('nope');
 });

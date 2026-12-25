@@ -4,7 +4,7 @@ import type { BarStore } from '.';
 /**
  * The store for the claude.ai artifact, where stock has to follow Tali from phone to bar screen.
  * The recipes and starting stock ship with the page. The artifact's database holds only what was changed since,
- * one document per bottle, pantry answer or new ingredient, so two devices never overwrite each other's changes.
+ * one document per bottle, pantry answer, new ingredient or favorite, so two devices never overwrite each other's changes.
  */
 
 /** The parts of the artifact database this file uses. See the `db` capability of claude.ai artifacts. */
@@ -17,7 +17,7 @@ export interface ArtifactDb {
   collection(path: string): { onSnapshot(next: (snap: Snapshot) => void, error: (e: { code: string }) => void): () => void };
 }
 
-const COLLECTIONS = ['ingredients', 'bottles', 'pantry'] as const;
+const COLLECTIONS = ['ingredients', 'bottles', 'pantry', 'favorites'] as const;
 type CollectionName = (typeof COLLECTIONS)[number];
 /** By id, for each collection. Null until the database has answered for it. */
 type Changes = Record<CollectionName, Map<Id, unknown> | null>;
@@ -52,6 +52,9 @@ export function applyChanges(seed: BarFile, changes: Changes): BarFile {
       const change = changes.pantry?.get(item.ingredientId);
       return pantryItemSchema.safeParse({ ...item, ...(change as object | undefined) }).data ?? item;
     }),
+    recipeUserData: seed.recipes
+      .filter((r) => changes.favorites?.has(r.id))
+      .map((r) => ({ recipeId: r.id, favorite: true, rating: null, personalNotes: '' })),
     recipes: seed.recipes.map((recipe) => ({
       ...recipe,
       ingredients: recipe.ingredients.map((line) => ({
@@ -67,7 +70,7 @@ export function openSharedStore(input: unknown, removedRecipes: Id[], connect: (
   if (!parsed.ok) throw new Error(`This file cannot be used:\n${parsed.errors.join('\n')}`);
   const seed: BarFile = { ...parsed.data, recipes: parsed.data.recipes.filter((r) => !removedRecipes.includes(r.id)) };
 
-  const changes: Changes = { ingredients: null, bottles: null, pantry: null };
+  const changes: Changes = { ingredients: null, bottles: null, pantry: null, favorites: null };
   const confirmed = new Set<CollectionName>();
   const connection = connect();
   let lastWrite: Promise<unknown> = Promise.resolve();
@@ -139,6 +142,12 @@ export function openSharedStore(input: unknown, removedRecipes: Id[], connect: (
     setPantryStatus: (ingredientId, status) => write(async (db, { pantry }) => {
       if (!pantry.some((p) => p.ingredientId === ingredientId)) throw new Error(`There is no pantry item for "${ingredientId}"`);
       await db.doc(`pantry/${ingredientId}`).set({ status });
+    }),
+
+    setFavorite: (recipeId, favorite) => write(async (db) => {
+      if (!seed.recipes.some((r) => r.id === recipeId)) throw new Error(`There is no recipe with id "${recipeId}"`);
+      const doc = db.doc(`favorites/${recipeId}`);
+      await (favorite ? doc.set({ favorite }) : doc.delete());
     }),
   };
 }

@@ -5,12 +5,13 @@ import { ActiveFilters } from '../ui/ActiveFilters';
 import { BackButton } from '../ui/BackButton';
 import { useBar } from '../ui/BarContext';
 import { DrinkTile } from '../ui/DrinkTile';
+import { Heart } from '../ui/Heart';
 import { Filters } from '../ui/FilterSheet';
 
 const byName = (a: Recipe, b: Recipe) => a.name.localeCompare(b.name);
 
 export function Drinks() {
-  const { data, matches, filters, setFilters, search, setSearch, scope, setScope } = useBar();
+  const { data, matches, favorites, filters, setFilters, search, setSearch, scope, setScope } = useBar();
   const { now, later } = useMemo(() => {
     const groups = groupByMatch(filterRecipes(data, matches, filters, search), matches);
     return { now: [...groups.ready, ...groups.swap].sort(byName), later: [...groups.check, ...groups.missing] };
@@ -35,6 +36,11 @@ export function Drinks() {
           </label>
           <Filters doneLabel={`Show ${shown} ${shown === 1 ? 'drink' : 'drinks'}`} />
         </div>
+        {favorites.size > 0 && !filters.favorites && (
+          <button type="button" className="chip favorites-chip" onClick={() => setFilters({ ...filters, favorites: true })}>
+            <Heart filled /> Favorites
+          </button>
+        )}
         <ActiveFilters />
       </div>
 

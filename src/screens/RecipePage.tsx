@@ -12,6 +12,7 @@ import { useBar } from '../ui/BarContext';
 import { drinkStyle } from '../ui/DrinkTile';
 import { Glass } from '../ui/Glass';
 import { allergenText, FLAVOR_LABEL } from '../ui/labels';
+import { Heart } from '../ui/Heart';
 import { liquidColor } from '../ui/liquids';
 import { nameOf, StatusIcon } from '../ui/status';
 
@@ -38,7 +39,7 @@ export function RecipePage() {
 }
 
 function RecipeDetails({ recipe }: { recipe: Recipe }) {
-  const { data, matches, ingredients, backdrops, volume, setVolume, setFilters, setSearch, setScope } = useBar();
+  const { data, matches, ingredients, backdrops, volume, setVolume, favorites, setFavorite, setFilters, setSearch, setScope } = useBar();
   const navigate = useNavigate();
   const [servings, setServings] = useState(recipe.servings);
 
@@ -63,6 +64,15 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
       <title>{`${recipe.name} | Absinthe Minded`}</title>
       <header className="hero recipe-hero" style={drinkStyle(recipe, backdrops)}>
         <BackButton toPrevious />
+        <button
+          type="button"
+          className="favorite"
+          aria-label="Favorite"
+          aria-pressed={favorites.has(recipe.id)}
+          onClick={() => setFavorite(recipe.id, !favorites.has(recipe.id))}
+        >
+          <Heart filled={favorites.has(recipe.id)} />
+        </button>
         <div className="hero-text">
           <h1 tabIndex={-1}>{recipe.name}</h1>
           {glass && <p className="hero-flavors">{glass}</p>}

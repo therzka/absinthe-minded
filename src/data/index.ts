@@ -1,5 +1,5 @@
 import { Dexie, liveQuery, type Table } from 'dexie';
-import { parseBarFile, type BarFile, type Bottle, type Collection, type Id, type Ingredient, type PantryItem, type Recipe, type Substitution } from '../domain/schema';
+import { parseBarFile, type BarFile, type Bottle, type Collection, type Id, type Ingredient, type PantryItem, type Recipe, type RecipeUserData, type Substitution } from '../domain/schema';
 
 /** What the screens need from storage. This file keeps it in the browser, sharedStore.ts in a claude.ai artifact. */
 export interface BarStore {
@@ -9,6 +9,7 @@ export interface BarStore {
   addBottle(bottle: Bottle, newIngredient?: Ingredient): Promise<void>;
   deleteBottle(id: Id): Promise<void>;
   setPantryStatus(ingredientId: Id, status: PantryItem['status']): Promise<void>;
+  setFavorite(recipeId: Id, favorite: boolean): Promise<void>;
 }
 
 const LISTS = [
@@ -151,6 +152,16 @@ export function openBarStore(name = 'absinthe-minded') {
     async setPantryStatus(ingredientId: Id, status: PantryItem['status']): Promise<void> {
       const updated = await db.table<PantryItem>('pantry').where('ingredientId').equals(ingredientId).modify({ status });
       if (updated === 0) throw new Error(`There is no pantry item for "${ingredientId}"`);
+    },
+
+    /** Keeps any rating and notes the recipe already has. */
+    async setFavorite(recipeId: Id, favorite: boolean): Promise<void> {
+      await db.transaction('rw', db.tables, async () => {
+        const known = await list('recipes').where('id').equals(recipeId).count();
+        if (known === 0) throw new Error(`There is no recipe with id "${recipeId}"`);
+        const updated = await db.table<RecipeUserData>('recipeUserData').where('recipeId').equals(recipeId).modify({ favorite });
+        if (updated === 0) await list('recipeUserData').add({ recipeId, favorite, rating: null, personalNotes: '' } as Stored);
+      });
     },
 
     close: () => db.close(),

@@ -91,10 +91,21 @@ test('a deleted starting bottle stays deleted after reopening, also in recipes',
   expect(JSON.stringify([read().bottles, read().recipes])).not.toContain('campari-1');
 });
 
+test('a favorite shows up on another device, and can be taken back', async () => {
+  const { db } = fakeDb();
+  const phone = await open(db);
+  const bar = await open(db);
+  await phone.store.setFavorite('negroni', true);
+  expect(bar.read().recipeUserData).toMatchObject([{ recipeId: 'negroni', favorite: true }]);
+  await bar.store.setFavorite('negroni', false);
+  expect(phone.read().recipeUserData).toEqual([]);
+});
+
 test('unknown items fail loudly', async () => {
   const { store } = await open(fakeDb().db);
   await expect(store.updateBottle('nope', {})).rejects.toThrow('nope');
   await expect(store.setPantryStatus('nope', 'have')).rejects.toThrow('nope');
+  await expect(store.setFavorite('nope', true)).rejects.toThrow('nope');
   await expect(store.addBottle(aperol)).rejects.toThrow('aperol');
 });
 

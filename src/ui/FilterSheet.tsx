@@ -17,11 +17,11 @@ function Group({ title, children }: { title: string; children: ReactNode }) {
 
 /** The Filters button, and the sheet it opens. */
 export function Filters({ doneLabel }: { doneLabel: string }) {
-  const { data, filters, setFilters } = useBar();
+  const { data, favorites, filters, setFilters } = useBar();
   const dialog = useRef<HTMLDialogElement>(null);
   const spirits = useMemo(() => baseSpiritOptions(data), [data]);
   const count = countFilters(filters);
-  const hasFavorites = filters.favorites || data.recipeUserData.some((u) => u.favorite);
+  const hasFavorites = filters.favorites || favorites.size > 0;
 
   return (
     <>

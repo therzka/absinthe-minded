@@ -34,6 +34,8 @@ interface Bar {
   addBottle: (bottle: Bottle, newIngredient?: Ingredient) => void;
   editBottle: (bottle: Bottle, changes: Partial<Omit<Bottle, 'id'>>, newIngredient?: Ingredient) => void;
   deleteBottle: (bottle: Bottle) => void;
+  favorites: Set<string>;
+  setFavorite: (recipeId: string, favorite: boolean) => void;
 }
 
 interface Toast {
@@ -127,6 +129,11 @@ export function BarProvider({ store, children }: {
     save(() => store.deleteBottle(bottle.id), `${bottle.name} deleted`);
   }, [save, store]);
 
+  // The heart itself shows that it worked, so only a failure needs words.
+  const setFavorite = useCallback((recipeId: string, favorite: boolean) => {
+    store.setFavorite(recipeId, favorite).catch(() => setToast({ text: 'That was not saved. Try again.' }));
+  }, [store]);
+
   const recipes = data?.recipes;
   const ingredientList = data?.ingredients;
   const backdrops = useMemo(
@@ -140,11 +147,12 @@ export function BarProvider({ store, children }: {
     ingredients: new Map(data.ingredients.map((i) => [i.id, i])),
     backdrops,
     filters, setFilters, search, setSearch, volume, scope, setScope, suggestion, stepSuggestion, startOver,
-    answerPantry, setBottleStock, addBottle, editBottle, deleteBottle,
+    favorites: new Set(data.recipeUserData.filter((u) => u.favorite).map((u) => u.recipeId)),
+    answerPantry, setBottleStock, addBottle, editBottle, deleteBottle, setFavorite,
     setVolume: (value) => { setVolumeState(value); saveVolumeSystem(value); },
   } : null, [
     data, backdrops, filters, search, volume, scope, suggestion, stepSuggestion, startOver,
-    answerPantry, setBottleStock, addBottle, editBottle, deleteBottle,
+    answerPantry, setBottleStock, addBottle, editBottle, deleteBottle, setFavorite,
   ]);
 
   // Data that arrives late replaces the error, and an error after that leaves the last known stock on screen.
