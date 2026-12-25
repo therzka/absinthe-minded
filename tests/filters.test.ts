@@ -21,10 +21,6 @@ describe('filters', () => {
     expect(ids({ noNuts: true }, '', d)).not.toContain('jasmine');
   });
 
-  test('collection', () => {
-    expect(ids({ collections: ['nye-2026-on-request'] }).sort()).toEqual(['daiquiri', 'manhattan', 'margarita', 'negroni']);
-  });
-
   test('two methods mean either one', () => {
     expect(ids({ methods: ['drip', 'clarify'] }).sort()).toEqual(['absinthe-drip', 'clarified-mexican-chocolate-punch']);
   });

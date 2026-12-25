@@ -21,10 +21,6 @@ export function ActiveFilters() {
   for (const m of filters.methods) {
     active.push({ key: `method-${m}`, label: METHOD_LABEL[m], without: { methods: filters.methods.filter((x) => x !== m) } });
   }
-  for (const c of filters.collections) {
-    const label = data.collections.find((x) => x.id === c)?.name ?? c;
-    active.push({ key: `collection-${c}`, label, without: { collections: filters.collections.filter((x) => x !== c) } });
-  }
   if (active.length === 0) return null;
 
   return (

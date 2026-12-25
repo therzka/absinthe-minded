@@ -13,16 +13,15 @@ export interface RecipeFilters {
   /** Within each list below, any one may match. Across different filters, all must match. */
   spirits: Id[];
   methods: Recipe['method'][];
-  collections: Id[];
 }
 
 export const NO_FILTERS: RecipeFilters = {
-  favorites: false, noNuts: false, noDairy: false, flavors: [], spirits: [], methods: [], collections: [],
+  favorites: false, noNuts: false, noDairy: false, flavors: [], spirits: [], methods: [],
 };
 
 export function countFilters(f: RecipeFilters): number {
   return [f.favorites, f.noNuts, f.noDairy].filter(Boolean).length
-    + f.flavors.length + f.spirits.length + f.methods.length + f.collections.length;
+    + f.flavors.length + f.spirits.length + f.methods.length;
 }
 
 const OTHER = 'other';
@@ -61,13 +60,9 @@ export function filterRecipes(
   const words = searchWords(search);
   const ingredientText = new Map(data.ingredients.map((i) => [i.id, normalize([i.name, ...i.aliases].join(' '))]));
   const favorites = new Set(data.recipeUserData.filter((u) => u.favorite).map((u) => u.recipeId));
-  const collected = new Set(
-    data.collections.filter((c) => filters.collections.includes(c.id)).flatMap((c) => c.recipeIds),
-  );
 
   return data.recipes.filter((recipe) => {
     if (filters.favorites && !favorites.has(recipe.id)) return false;
-    if (filters.collections.length > 0 && !collected.has(recipe.id)) return false;
     if (filters.methods.length > 0 && !filters.methods.includes(recipe.method)) return false;
     if (filters.spirits.length > 0
       && !baseSpiritsOf(recipe, data.ingredients).some((s) => filters.spirits.includes(s))) return false;

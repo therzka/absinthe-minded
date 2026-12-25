@@ -80,17 +80,6 @@ export function Filters({ doneLabel }: { doneLabel: string }) {
               </Chip>
             ))}
           </Group>
-          <Group title="Collection">
-            {data.collections.map((c) => (
-              <Chip
-                key={c.id}
-                on={filters.collections.includes(c.id)}
-                onToggle={() => setFilters({ ...filters, collections: toggle(filters.collections, c.id) })}
-              >
-                {c.name}
-              </Chip>
-            ))}
-          </Group>
         </div>
         <div className="sheet-actions">
           <button type="button" className="button" disabled={count === 0} onClick={() => setFilters(NO_FILTERS)}>
