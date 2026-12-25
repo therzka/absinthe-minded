@@ -1,0 +1,5695 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-25",
+  "units": [
+    "oz",
+    "tsp",
+    "cup",
+    "dash",
+    "drop",
+    "pinch",
+    "rinse",
+    "leaf",
+    "piece"
+  ],
+  "ingredients": [
+    {
+      "id": "vodka",
+      "name": "Vodka",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "grain-spirit",
+      "name": "High-proof grain spirit",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Everclear"
+      ],
+      "note": "Far stronger than vodka. Never substitute it for vodka one for one."
+    },
+    {
+      "id": "gin",
+      "name": "Gin",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "gin-basil",
+      "name": "Basil-infused gin",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": "No parent on purpose: it should not satisfy a recipe that asks for plain gin."
+    },
+    {
+      "id": "tequila",
+      "name": "Tequila",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "tequila-silver",
+      "name": "Silver tequila",
+      "category": "spirit",
+      "parentId": "tequila",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "blanco",
+        "plata"
+      ],
+      "note": null
+    },
+    {
+      "id": "tequila-reposado",
+      "name": "Reposado tequila",
+      "category": "spirit",
+      "parentId": "tequila",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "tequila-anejo",
+      "name": "Añejo tequila",
+      "category": "spirit",
+      "parentId": "tequila",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "mezcal-chili",
+      "name": "Thai chili-infused mezcal",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": "Taste first. If it is very hot, use half mezcal and half tequila."
+    },
+    {
+      "id": "rum",
+      "name": "Rum",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "rum-white",
+      "name": "White rum",
+      "category": "spirit",
+      "parentId": "rum",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "rum-aged",
+      "name": "Aged or gold rum",
+      "category": "spirit",
+      "parentId": "rum",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "rum-black",
+      "name": "Black rum",
+      "category": "spirit",
+      "parentId": "rum",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "cachaca",
+      "name": "Cachaça",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "whiskey",
+      "name": "Whiskey",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "whiskey-rye",
+      "name": "Rye whiskey",
+      "category": "spirit",
+      "parentId": "whiskey",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "whiskey-bourbon",
+      "name": "Bourbon",
+      "category": "spirit",
+      "parentId": "whiskey",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "whisky-scotch",
+      "name": "Scotch whisky",
+      "category": "spirit",
+      "parentId": "whiskey",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "absinthe",
+      "name": "Absinthe",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "vermouth",
+      "name": "Vermouth (style unknown)",
+      "category": "fortified-wine",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": "Parent of sweet and dry. A bottle filed here matches neither until its style is set."
+    },
+    {
+      "id": "vermouth-sweet",
+      "name": "Sweet vermouth",
+      "category": "fortified-wine",
+      "parentId": "vermouth",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "rosso",
+        "red vermouth"
+      ],
+      "note": null
+    },
+    {
+      "id": "vermouth-dry",
+      "name": "Dry vermouth",
+      "category": "fortified-wine",
+      "parentId": "vermouth",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "campari",
+      "name": "Campari",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "amaro-montenegro",
+      "name": "Amaro Montenegro",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "triple-sec",
+      "name": "Triple sec",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Cointreau",
+        "orange liqueur"
+      ],
+      "note": null
+    },
+    {
+      "id": "grand-marnier",
+      "name": "Grand Marnier",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "melon-liqueur",
+      "name": "Melon liqueur",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Midori"
+      ],
+      "note": null
+    },
+    {
+      "id": "elderflower-liqueur",
+      "name": "Elderflower liqueur",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "St-Germain"
+      ],
+      "note": null
+    },
+    {
+      "id": "coffee-liqueur",
+      "name": "Coffee liqueur",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Kahlúa"
+      ],
+      "note": null
+    },
+    {
+      "id": "sambuca",
+      "name": "Sambuca",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "irish-cream",
+      "name": "Irish cream",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [
+        "dairy"
+      ],
+      "mayContain": [],
+      "aliases": [
+        "Baileys"
+      ],
+      "note": "Curdles with citrus."
+    },
+    {
+      "id": "rhino-cream",
+      "name": "Rhino cream liqueur",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [
+        "dairy"
+      ],
+      "mayContain": [],
+      "aliases": [],
+      "note": "Bottle identity is a guess (likely Royal Rhino). Curdles with citrus."
+    },
+    {
+      "id": "falernum",
+      "name": "Velvet falernum",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [
+        "tree-nuts"
+      ],
+      "aliases": [],
+      "note": "Usually made with almond. Check the label."
+    },
+    {
+      "id": "sparkling-wine",
+      "name": "Sparkling wine",
+      "category": "wine",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "prosecco",
+        "bubbly"
+      ],
+      "note": null
+    },
+    {
+      "id": "bitters-angostura",
+      "name": "Angostura bitters",
+      "category": "bitters",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "bitters-orange",
+      "name": "Orange bitters",
+      "category": "bitters",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "bitters-chocolate",
+      "name": "Chocolate bitters",
+      "category": "bitters",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "bitters-aromatic",
+      "name": "Aromatic bitters (Scrappy’s)",
+      "category": "bitters",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "tincture-fire",
+      "name": "Fire tincture",
+      "category": "bitters",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "simple-syrup",
+      "name": "Simple syrup",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "glitter-syrup",
+      "name": "Glitter simple syrup",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": "Glitter settles. Shake the bottle before measuring."
+    },
+    {
+      "id": "honey-syrup",
+      "name": "Honey syrup",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": "Equal parts honey and hot water."
+    },
+    {
+      "id": "grenadine",
+      "name": "Grenadine",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "orgeat",
+      "name": "Orgeat",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [
+        "tree-nuts"
+      ],
+      "mayContain": [],
+      "aliases": [],
+      "note": "Almond syrup."
+    },
+    {
+      "id": "lime-juice",
+      "name": "Lime juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "lemon-juice",
+      "name": "Lemon juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "orange-juice",
+      "name": "Orange juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "pineapple-juice",
+      "name": "Pineapple juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "cranberry-juice",
+      "name": "Cranberry juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "grapefruit-juice",
+      "name": "Grapefruit juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "soda-water",
+      "name": "Soda water",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "tonic",
+      "name": "Tonic water",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "ginger-beer",
+      "name": "Ginger beer",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "grapefruit-soda",
+      "name": "Grapefruit soda",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "espresso",
+      "name": "Espresso",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "hot-coffee",
+      "name": "Hot coffee",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "hot-chocolate",
+      "name": "Hot chocolate",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [
+        "dairy"
+      ],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "category": "dairy",
+      "parentId": null,
+      "contains": [
+        "dairy"
+      ],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "whole-milk",
+      "name": "Whole milk",
+      "category": "dairy",
+      "parentId": null,
+      "contains": [
+        "dairy"
+      ],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "lime",
+      "name": "Fresh lime",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "mint",
+      "name": "Fresh mint",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "sugar",
+      "name": "Sugar",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "sugar-cube",
+      "name": "Sugar cube",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "salt",
+      "name": "Salt",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "coffee-beans",
+      "name": "Coffee beans",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "citric-acid",
+      "name": "Citric acid",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "drinking-chocolate",
+      "name": "Drinking chocolate powder",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [
+        "dairy"
+      ],
+      "aliases": [],
+      "note": "Trader Joe’s. Check the label for allergens."
+    }
+  ],
+  "bottles": [
+    {
+      "id": "campari-1",
+      "name": "Campari",
+      "brand": "Campari",
+      "ingredientId": "campari",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": 60,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "rhino",
+      "name": "Rhino cream liqueur",
+      "brand": "Rhino",
+      "ingredientId": "rhino-cream",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is this a cream liqueur (Royal Rhino)? Only the word “Rhino” and the logo are readable.",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "green-swing-top-tequila",
+      "name": "Green swing-top tequila",
+      "brand": null,
+      "ingredientId": "tequila-silver",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": 5,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "What brand is it, and is it a silver tequila?",
+      "notes": "Nearly finished. Only “tequila” is readable, embossed in the glass.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "milagro-silver",
+      "name": "Milagro Silver",
+      "brand": "Milagro",
+      "ingredientId": "tequila-silver",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": 50,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "bombay-sapphire",
+      "name": "Bombay Sapphire",
+      "brand": "Bombay Sapphire",
+      "ingredientId": "gin",
+      "sizeMl": null,
+      "abv": 47,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Label size is not readable; it may be larger than 750 ml.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "novo-fogo-silver",
+      "name": "Novo Fogo Silver Cachaça",
+      "brand": "Novo Fogo",
+      "ingredientId": "cachaca",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": 10,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Makes one or two drinks.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "mount-gay-eclipse",
+      "name": "Mount Gay Eclipse",
+      "brand": "Mount Gay",
+      "ingredientId": "rum-aged",
+      "sizeMl": 750,
+      "abv": 40,
+      "fillPercent": 25,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "plantation-3-stars",
+      "name": "Plantation 3 Stars",
+      "brand": "Plantation",
+      "ingredientId": "rum-white",
+      "sizeMl": 750,
+      "abv": 41.2,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "titos-1",
+      "name": "Tito’s Handmade Vodka (open)",
+      "brand": "Tito’s",
+      "ingredientId": "vodka",
+      "sizeMl": null,
+      "abv": 40,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "wild-turkey-101-rye",
+      "name": "Wild Turkey 101 Rye",
+      "brand": "Wild Turkey",
+      "ingredientId": "whiskey-rye",
+      "sizeMl": null,
+      "abv": 50.5,
+      "fillPercent": 20,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": true,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "titos-2",
+      "name": "Tito’s Handmade Vodka (second bottle)",
+      "brand": "Tito’s",
+      "ingredientId": "vodka",
+      "sizeMl": null,
+      "abv": 40,
+      "fillPercent": 95,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": true,
+      "reviewQuestion": "Is this the extra vodka, or is there a third bottle?",
+      "notes": "Seen in the back row. Assumed to be the “extra bottle of vodka” Tali mentioned.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "everclear",
+      "name": "Everclear",
+      "brand": "Everclear",
+      "ingredientId": "grain-spirit",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": false,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Keep out of recipe matching. Not a vodka swap.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "freeland-forest-gin",
+      "name": "Freeland Forest Gin",
+      "brand": "Freeland Spirits",
+      "ingredientId": "gin",
+      "sizeMl": 750,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "owner",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "basil-gin",
+      "name": "Basil-infused gin",
+      "brand": null,
+      "ingredientId": "gin-basil",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "owner",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Homemade or bought is not known.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "reposado",
+      "name": "Reposado tequila (brand unknown)",
+      "brand": null,
+      "ingredientId": "tequila-reposado",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "owner",
+      "needsReview": true,
+      "reviewQuestion": "Tali said the pale yellow bottle beside the Angostura is a reposado, but its blurry label looks like “Velvet Falernum”. Which bottle is the reposado, and what brand?",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "don-ramon-reposado",
+      "name": "Don Ramón Reposado",
+      "brand": "Don Ramón",
+      "ingredientId": "tequila-reposado",
+      "sizeMl": 200,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "milagro-anejo",
+      "name": "Milagro Añejo",
+      "brand": "Milagro",
+      "ingredientId": "tequila-anejo",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "thai-chili-mezcal",
+      "name": "Thai chili-infused mezcal",
+      "brand": null,
+      "ingredientId": "mezcal-chili",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "owner",
+      "needsReview": true,
+      "reviewQuestion": "Is this one bottle of chili-infused mezcal? Tali wrote “Thai chili and infused mezcal”.",
+      "notes": "Taste for heat first.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "rl-seales-12",
+      "name": "R.L. Seale’s 12 Year",
+      "brand": "R.L. Seale’s",
+      "ingredientId": "rum-aged",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "goslings-black-seal",
+      "name": "Gosling’s Black Seal",
+      "brand": "Gosling’s",
+      "ingredientId": "rum-black",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "chairmans-reserve-masters",
+      "name": "Chairman’s Reserve Master’s Selection",
+      "brand": "Chairman’s Reserve",
+      "ingredientId": "rum-aged",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": false,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Boxed. Sip neat rather than mix.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "bacardi-aged",
+      "name": "Bacardi (aged)",
+      "brand": "Bacardi",
+      "ingredientId": "rum-aged",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is this an aged Bacardi, and which one?",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "wild-turkey-101-bourbon",
+      "name": "Wild Turkey 101 Bourbon",
+      "brand": "Wild Turkey",
+      "ingredientId": "whiskey-bourbon",
+      "sizeMl": null,
+      "abv": 50.5,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "makers-mark",
+      "name": "Maker’s Mark",
+      "brand": "Maker’s Mark",
+      "ingredientId": "whiskey-bourbon",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Identified by the wax top and seal.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "bulleit",
+      "name": "Bulleit Bourbon",
+      "brand": "Bulleit",
+      "ingredientId": "whiskey-bourbon",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is this Bulleit Bourbon?",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "glenmorangie",
+      "name": "Glenmorangie",
+      "brand": "Glenmorangie",
+      "ingredientId": "whisky-scotch",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is this Glenmorangie, and which expression?",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "martini-rossi-rosso",
+      "name": "Martini & Rossi Rosso",
+      "brand": "Martini & Rossi",
+      "ingredientId": "vermouth-sweet",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "carpano-dry",
+      "name": "Carpano Dry",
+      "brand": "Carpano",
+      "ingredientId": "vermouth-dry",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "grassotti-vermouth",
+      "name": "Grassotti vermouth",
+      "brand": "Grassotti",
+      "ingredientId": "vermouth",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is it sweet or dry? Set the ingredient to match, and recipes will start using it.",
+      "notes": "Tali confirmed a vermouth. The brand is a partial label reading.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "campari-2",
+      "name": "Campari (second bottle)",
+      "brand": "Campari",
+      "ingredientId": "campari",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "midori",
+      "name": "Midori",
+      "brand": "Midori",
+      "ingredientId": "melon-liqueur",
+      "sizeMl": 750,
+      "abv": 20,
+      "fillPercent": 50,
+      "fillSource": "photo-estimate",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "kahlua",
+      "name": "Kahlúa",
+      "brand": "Kahlúa",
+      "ingredientId": "coffee-liqueur",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "baileys",
+      "name": "Baileys Irish Cream",
+      "brand": "Baileys",
+      "ingredientId": "irish-cream",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "Identified by the logo.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "amaro-montenegro",
+      "name": "Amaro Montenegro",
+      "brand": "Montenegro",
+      "ingredientId": "amaro-montenegro",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "vincenzi-sambuca",
+      "name": "Vincenzi Sambuca",
+      "brand": "Vincenzi",
+      "ingredientId": "sambuca",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "velvet-falernum",
+      "name": "Velvet falernum",
+      "brand": null,
+      "ingredientId": "falernum",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "owner",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": "May be the pale yellow bottle beside the Angostura. See the reposado entry.",
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "grande-absente",
+      "name": "Grande Absente",
+      "brand": "Grande Absente",
+      "ingredientId": "absinthe",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "label",
+      "needsReview": false,
+      "reviewQuestion": null,
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "st-germain",
+      "name": "St-Germain",
+      "brand": "St-Germain",
+      "ingredientId": "elderflower-liqueur",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is the amber fluted bottle St-Germain?",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    },
+    {
+      "id": "grand-marnier",
+      "name": "Grand Marnier",
+      "brand": "Grand Marnier",
+      "ingredientId": "grand-marnier",
+      "sizeMl": null,
+      "abv": null,
+      "fillPercent": null,
+      "fillSource": "unknown",
+      "status": "in-stock",
+      "useFirst": false,
+      "useInMixing": true,
+      "identification": "guess",
+      "needsReview": true,
+      "reviewQuestion": "Is the bottle with the red cap Grand Marnier?",
+      "notes": null,
+      "photo": null,
+      "addedOn": "2026-12-21"
+    }
+  ],
+  "pantry": [
+    {
+      "ingredientId": "triple-sec",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "sparkling-wine",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "bitters-angostura",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "bitters-orange",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": "Scrappy’s mini, 0.5 oz"
+    },
+    {
+      "ingredientId": "bitters-chocolate",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": "Scrappy’s mini, 0.5 oz"
+    },
+    {
+      "ingredientId": "bitters-aromatic",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": "Scrappy’s mini, 0.5 oz"
+    },
+    {
+      "ingredientId": "tincture-fire",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": "Scrappy’s mini, 0.5 oz"
+    },
+    {
+      "ingredientId": "simple-syrup",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "glitter-syrup",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "honey-syrup",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "grenadine",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "orgeat",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "lime-juice",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "lemon-juice",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "orange-juice",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "pineapple-juice",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "cranberry-juice",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "grapefruit-juice",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "soda-water",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "tonic",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "ginger-beer",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "grapefruit-soda",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "espresso",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "hot-coffee",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "hot-chocolate",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "water",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "cream",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "whole-milk",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "lime",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "mint",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "sugar",
+      "status": "unknown",
+      "onShoppingList": true,
+      "notes": null
+    },
+    {
+      "ingredientId": "sugar-cube",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "salt",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "coffee-beans",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "citric-acid",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "drinking-chocolate",
+      "status": "have",
+      "onShoppingList": false,
+      "notes": "Trader Joe’s"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "negroni",
+      "name": "Negroni",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange peel",
+      "instructions": "Stir, serve over ice, orange peel",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "negroni-sbagliato",
+      "name": "Negroni Sbagliato",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": "orange slice",
+      "instructions": "Build over ice, orange slice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "americano",
+      "name": "Americano",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": "orange slice",
+      "instructions": "Build over ice, orange slice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "garibaldi",
+      "name": "Garibaldi",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orange-juice",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mezcal-negroni",
+      "name": "Mezcal Negroni",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "mezcal-chili",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange peel",
+      "instructions": "Stir, serve over ice, orange peel",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "tags": []
+    },
+    {
+      "id": "rosita",
+      "name": "Rosita",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila-reposado",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "reposado"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 1,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "margarita",
+      "name": "Margarita",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "salt rim",
+      "instructions": "Shake, serve over ice, salt rim",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "fire-margarita",
+      "name": "Fire Margarita",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "tincture-fire",
+          "amount": 2,
+          "unit": "drop",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice; taste before adding more heat",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "melon-margarita",
+      "name": "Melon Margarita",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "paloma",
+      "name": "Paloma",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grapefruit-soda",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice, pinch of salt",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "siesta",
+      "name": "Siesta",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grapefruit-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "tequila-sunrise",
+      "name": "Tequila Sunrise",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "reposado",
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orange-juice",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice, pour grenadine last",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "the-ball-drop",
+      "name": "The Ball Drop",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila-silver",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "mezcal-chili",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "glitter-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "salt",
+          "amount": 1,
+          "unit": "pinch",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "untested",
+      "sourceUrl": null,
+      "notes": "Invented for this party. The mezcal sets the heat and the Midori the sweetness, so adjust those first.",
+      "tags": []
+    },
+    {
+      "id": "french-75",
+      "name": "French 75",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Shake all but the wine, strain into a flute, top",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "tom-collins",
+      "name": "Tom Collins",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "highball",
+      "garnish": null,
+      "instructions": "Build in a tall glass over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "bees-knees",
+      "name": "Bee’s Knees",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "equal parts honey and hot water"
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "southside",
+      "name": "Southside",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "leaf",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "jasmine",
+      "name": "Jasmine",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "army-and-navy",
+      "name": "Army and Navy",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "french-gimlet",
+      "name": "French Gimlet",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "elderflower-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "dry-martini",
+      "name": "Dry Martini",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-orange",
+          "amount": 1,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "lemon peel or olive",
+      "instructions": "Stir, strain, lemon peel or olive",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "midnight-glitter",
+      "name": "Midnight Glitter",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "glitter-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Shake all but the wine, strain into a flute, top",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "moscow-mule",
+      "name": "Moscow Mule",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "cosmopolitan",
+      "name": "Cosmopolitan",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "lemon-drop",
+      "name": "Lemon Drop",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "sugared rim",
+      "instructions": "Shake, strain into a sugared rim",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "melon-ball",
+      "name": "Melon Ball",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orange-juice",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [
+            "pineapple-juice"
+          ],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "espresso-martini",
+      "name": "Espresso Martini",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "espresso",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake hard, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "black-russian",
+      "name": "Black Russian",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mudslide",
+      "name": "Mudslide",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "jungle-bird",
+      "name": "Jungle Bird",
+      "menuSection": "Mount Gay rum",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "mount-gay-eclipse"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "pineapple-juice",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "rum-swizzle",
+      "name": "Rum Swizzle",
+      "menuSection": "Mount Gay rum",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "mount-gay-eclipse"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "swizzle",
+      "glass": null,
+      "garnish": "mint sprig",
+      "instructions": "Swizzle or stir with crushed ice, mint sprig",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "old-cuban",
+      "name": "Old Cuban",
+      "menuSection": "Mount Gay rum",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "mount-gay-eclipse"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 6,
+          "unit": "leaf",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake all but the wine, strain, top",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "royal-bermuda-yacht-club",
+      "name": "Royal Bermuda Yacht Club",
+      "menuSection": "Mount Gay rum",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "mount-gay-eclipse"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mai-tai",
+      "name": "Mai Tai",
+      "menuSection": "Mount Gay rum",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "mount-gay-eclipse"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "rum-black",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "goslings-black-seal"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "mint sprig",
+      "instructions": "Shake, serve over crushed ice, mint sprig",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": "Grand Marnier works in place of triple sec.",
+      "tags": []
+    },
+    {
+      "id": "daiquiri",
+      "name": "Daiquiri",
+      "menuSection": "Plantation rum and cachaça",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-white",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "plantation-3-stars"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mojito",
+      "name": "Mojito",
+      "menuSection": "Plantation rum and cachaça",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-white",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "plantation-3-stars"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 8,
+          "unit": "leaf",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "muddle",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Muddle mint gently, build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "rum-buck",
+      "name": "Rum Buck",
+      "menuSection": "Plantation rum and cachaça",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-white",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "plantation-3-stars"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice, 2 dashes Angostura",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "caipirinha",
+      "name": "Caipirinha",
+      "menuSection": "Plantation rum and cachaça",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "cachaca",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "novo-fogo-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime",
+          "amount": 0.5,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Cut in wedges"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 2,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "muddle",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Muddle lime and sugar, add ice and cachaça",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "manhattan",
+      "name": "Manhattan",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "cherry",
+      "instructions": "Stir, strain, cherry",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "chocolate-manhattan",
+      "name": "Chocolate Manhattan",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-chocolate",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "cherry",
+      "instructions": "Stir, strain, cherry",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "boulevardier",
+      "name": "Boulevardier",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "old-pal",
+      "name": "Old Pal",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "campari",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "whiskey-sour",
+      "name": "Whiskey Sour",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "sazerac",
+      "name": "Sazerac",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sugar-cube",
+          "amount": 1,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-aromatic",
+          "amount": 3,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 1,
+          "unit": "rinse",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "lemon peel",
+      "instructions": "Stir, strain into the rinsed glass, lemon peel",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "trinidad-sour",
+      "name": "Trinidad Sour",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain; yes, a full 1½ oz of bitters",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": "The 1.5 oz of bitters is correct.",
+      "tags": []
+    },
+    {
+      "id": "rhino-hot-chocolate",
+      "name": "Rhino Hot Chocolate",
+      "menuSection": "Rhino cream liqueur",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rhino-cream",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "rhino"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "hot-chocolate",
+          "amount": 6,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "whipped cream",
+      "instructions": "Stir, whipped cream",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "rhino-white-russian",
+      "name": "Rhino White Russian",
+      "menuSection": "Rhino cream liqueur",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "rhino-cream",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "rhino"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "rhino-espresso-martini",
+      "name": "Rhino Espresso Martini",
+      "menuSection": "Rhino cream liqueur",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "rhino-cream",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "rhino"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "espresso",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake hard, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "melon-cream-shot",
+      "name": "Melon Cream Shot",
+      "menuSection": "Rhino cream liqueur",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "rhino-cream",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "rhino"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "layer",
+      "glass": "shot",
+      "garnish": null,
+      "instructions": "Layer the Rhino on top; an original, so taste one first",
+      "origin": "menu",
+      "testStatus": "untested",
+      "sourceUrl": null,
+      "notes": "An original. Taste one first.",
+      "tags": []
+    },
+    {
+      "id": "midnight-melon",
+      "name": "Midnight Melon",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Build in a flute",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "falernum-fizz",
+      "name": "Falernum Fizz",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "falernum",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Build in a flute",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "elderflower-spritz",
+      "name": "Elderflower Spritz",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "elderflower-liqueur",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": "lemon peel",
+      "instructions": "Build over ice, lemon peel",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "basil-french-75",
+      "name": "Basil French 75",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin-basil",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Shake all but the wine, strain into a flute, top",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "death-in-the-afternoon",
+      "name": "Death in the Afternoon",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "absinthe",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Build in a flute",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "basil-gimlet",
+      "name": "Basil Gimlet",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin-basil",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "basil-smash",
+      "name": "Basil Smash",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin-basil",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "forest-gin-and-tonic",
+      "name": "Forest Gin and Tonic",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "freeland-forest-gin"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "tonic",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": "lemon peel or a rosemary sprig",
+      "instructions": "Build over ice, lemon peel or a rosemary sprig",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "thai-chili-mezcal-margarita",
+      "name": "Thai Chili Mezcal Margarita",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "mezcal-chili",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "salt rim",
+      "instructions": "Shake, serve over ice, salt rim",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "tags": []
+    },
+    {
+      "id": "mezcal-mule",
+      "name": "Mezcal Mule",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "mezcal-chili",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "tags": []
+    },
+    {
+      "id": "mezcal-and-montenegro",
+      "name": "Mezcal and Montenegro",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "mezcal-chili",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "amaro-montenegro",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir, serve in a small glass",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "tags": []
+    },
+    {
+      "id": "cadillac-margarita",
+      "name": "Cadillac Margarita",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila-reposado",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "reposado"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grand-marnier",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "salt rim",
+      "instructions": "Shake, serve over ice, salt rim",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "infante",
+      "name": "Infante",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila-reposado",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "reposado"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orgeat",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "grated nutmeg",
+      "instructions": "Shake, serve over ice, grated nutmeg",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "anejo-old-fashioned",
+      "name": "Añejo Old Fashioned",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila-anejo",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "milagro-anejo"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-chocolate",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange peel",
+      "instructions": "Stir over ice, orange peel",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "dark-n-stormy",
+      "name": "Dark ’n’ Stormy",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-black",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "goslings-black-seal"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice, float the rum",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "corn-n-oil",
+      "name": "Corn ’n’ Oil",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-black",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "goslings-black-seal"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over crushed ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "el-presidente",
+      "name": "El Presidente",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bacardi-aged"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grand-marnier",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "rum-old-fashioned",
+      "name": "Rum Old Fashioned",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "rl-seales-12"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange peel",
+      "instructions": "Stir over ice, orange peel",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "gold-rush",
+      "name": "Gold Rush",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "kentucky-mule",
+      "name": "Kentucky Mule",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "ginger-beer",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "brown-derby",
+      "name": "Brown Derby",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grapefruit-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "montenegro-manhattan",
+      "name": "Montenegro Manhattan",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "amaro-montenegro",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 1,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "cherry",
+      "instructions": "Stir, strain, cherry",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "montenegro-sour",
+      "name": "Montenegro Sour",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "amaro-montenegro",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, serve over ice",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "rob-roy",
+      "name": "Rob Roy",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whisky-scotch",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "glenmorangie"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "cherry",
+      "instructions": "Stir, strain, cherry",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "japanese-slipper",
+      "name": "Japanese Slipper",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "iron-ranger",
+      "name": "Iron Ranger",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "pineapple-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "grated cinnamon and mint",
+      "instructions": "Shake, strain over crushed ice, grated cinnamon and mint",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/iron-ranger/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "b-52",
+      "name": "B-52",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grand-marnier",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "layer",
+      "glass": "shot",
+      "garnish": null,
+      "instructions": "Layer in that order in a shot glass",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "baby-guinness",
+      "name": "Baby Guinness",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "layer",
+      "glass": "shot",
+      "garnish": null,
+      "instructions": "Float the Baileys on top in a shot glass",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "baileys-coffee",
+      "name": "Baileys Coffee",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "irish-cream",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "hot-coffee",
+          "amount": 6,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "whipped cream",
+      "instructions": "Stir, whipped cream",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "sambuca-con-mosca",
+      "name": "Sambuca con Mosca",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "sambuca",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-beans",
+          "amount": 3,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Serve neat, beans on top",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "caffe-corretto",
+      "name": "Caffè Corretto",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "espresso",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sambuca",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir together",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "absinthe-drip",
+      "name": "Absinthe Drip",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "absinthe",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "water",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sugar-cube",
+          "amount": 1,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "drip",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Drip the water slowly over the sugar",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": null,
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mangled-frog-shot",
+      "name": "Mangled Frog Shot",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "grenadine",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "layer",
+      "glass": "shot",
+      "garnish": null,
+      "instructions": "Layer in that order in a shot glass",
+      "origin": "menu",
+      "testStatus": "standard",
+      "sourceUrl": "https://dishesdelish.com/mangled-frog-shot/",
+      "notes": "Close match to the source, not an exact copy. Pour over the back of a spoon.",
+      "tags": []
+    },
+    {
+      "id": "melon-glitter-drop",
+      "name": "Melon Glitter Drop",
+      "menuSection": "From chat",
+      "servings": 4,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "glitter-syrup",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "shot",
+      "garnish": null,
+      "instructions": "Shake with ice, strain into shot glasses and serve right away, because the glitter settles.",
+      "origin": "chat",
+      "testStatus": "untested",
+      "sourceUrl": null,
+      "notes": "Makes four shots.",
+      "tags": []
+    },
+    {
+      "id": "clarified-mexican-chocolate-punch",
+      "name": "Clarified Mexican Chocolate Punch",
+      "menuSection": "From chat",
+      "servings": 8,
+      "ingredients": [
+        {
+          "ingredientId": "tequila-silver",
+          "amount": 10,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "mezcal-chili",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "drinking-chocolate",
+          "amount": 0.5,
+          "unit": "cup",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Dissolve in the hot water"
+        },
+        {
+          "ingredientId": "water",
+          "amount": 6,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Hot, for the chocolate"
+        },
+        {
+          "ingredientId": "citric-acid",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "5 g"
+        },
+        {
+          "ingredientId": "water",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "For the citric acid"
+        },
+        {
+          "ingredientId": "whole-milk",
+          "amount": 8,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Cold"
+        }
+      ],
+      "method": "clarify",
+      "glass": null,
+      "garnish": null,
+      "instructions": "1. Dissolve the chocolate in the hot water and the citric acid in the other 3 oz of water. Let the chocolate cool, then mix everything except the milk. Taste, and add simple syrup if it is too tart.\n2. Put the milk in a large bowl. Slowly pour the cocktail into the milk. It should curdle.\n3. Stir once gently, then refrigerate for at least an hour, or overnight.\n4. Pour slowly through a coffee filter set in a strainer. Put the cloudy first cup back through the same curds. Do not squeeze or stir them. This can take several hours.\n5. Bottle and chill. Pour 3 oz over a big ice cube, with a dash of chocolate bitters or fire tincture.",
+      "origin": "chat",
+      "testStatus": "untested",
+      "sourceUrl": null,
+      "notes": "Try a half batch first. Keeps at least a week in the fridge. Still contains dairy after straining.",
+      "tags": []
+    }
+  ],
+  "substitutions": [
+    {
+      "ingredientId": "triple-sec",
+      "substituteId": "grand-marnier",
+      "ratio": 1,
+      "recipeIds": null,
+      "notes": "Richer and sweeter."
+    },
+    {
+      "ingredientId": "whiskey-rye",
+      "substituteId": "whiskey-bourbon",
+      "ratio": 1,
+      "recipeIds": null,
+      "notes": "Softer. The Manhattan plan switches to bourbon when the rye runs out."
+    },
+    {
+      "ingredientId": "whiskey-bourbon",
+      "substituteId": "whiskey-rye",
+      "ratio": 1,
+      "recipeIds": null,
+      "notes": null
+    },
+    {
+      "ingredientId": "rum-aged",
+      "substituteId": "rum-white",
+      "ratio": 1,
+      "recipeIds": null,
+      "notes": "Lighter. Fallback for Mount Gay."
+    },
+    {
+      "ingredientId": "simple-syrup",
+      "substituteId": "glitter-syrup",
+      "ratio": 1,
+      "recipeIds": [
+        "french-75",
+        "tom-collins",
+        "daiquiri"
+      ],
+      "notes": "Adds shimmer."
+    }
+  ],
+  "collections": [
+    {
+      "id": "nye-2026-definite",
+      "name": "New Year’s Eve: definite picks",
+      "recipeIds": [
+        "montenegro-sour",
+        "tequila-sunrise",
+        "mai-tai",
+        "iron-ranger",
+        "mangled-frog-shot"
+      ]
+    },
+    {
+      "id": "nye-2026-plan",
+      "name": "New Year’s Eve: also on the plan",
+      "recipeIds": [
+        "moscow-mule",
+        "the-ball-drop",
+        "midnight-glitter",
+        "rhino-hot-chocolate"
+      ]
+    },
+    {
+      "id": "nye-2026-on-request",
+      "name": "New Year’s Eve: on request",
+      "recipeIds": [
+        "daiquiri",
+        "negroni",
+        "manhattan",
+        "margarita"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three looks for Absinthe Minded</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Onest:wght@400;600;800&family=Shrikhand&family=Karla:wght@400;600;800&family=Big+Shoulders+Display:wght@600;800&family=Schibsted+Grotesk:wght@400;600;700&display=swap">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#d9d9de;color:#1d1d24;font:17px/1.45 Onest,sans-serif;padding:40px 24px}
+.look{max-width:860px;margin:0 auto 72px}
+.look>h2{font-size:28px;line-height:1.2}
+.look>p{max-width:62ch;margin:6px 0 20px}
+.pair{display:flex;flex-wrap:wrap;gap:28px}
+.phone{position:relative;width:375px;height:760px;overflow:hidden;border-radius:36px}
+.row{display:flex;align-items:center}
+svg{display:block}
+
+/* A: poured color */
+.a{background:oklch(19% .035 15);color:oklch(96% .015 60);font-family:Onest,sans-serif}
+.a h3{font:400 38px/1 'Dela Gothic One';padding:30px 20px 14px}
+.a .tabs{display:flex;gap:18px;padding:0 20px 14px;font-weight:600}
+.a .tabs span{opacity:.72}.a .tabs .on{opacity:1;border-bottom:3px solid}
+.a .drink{padding:15px 20px 17px}
+.a .drink b{display:block;font:400 27px/1.05 'Dela Gothic One'}
+.a .drink span{font-weight:600;font-size:16px}
+.a .go{position:absolute;inset:auto 16px 18px;height:58px;border-radius:29px;background:oklch(96% .015 60);color:oklch(19% .035 15);font-weight:800;font-size:18px;display:grid;place-items:center}
+.a .band{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 20px}
+.a .band b{font:400 26px/1 'Dela Gothic One';white-space:nowrap}
+.a .band span{text-align:right;font-weight:600;font-size:16px;line-height:1.25}
+.a .band span strong{display:block;font-weight:800;font-size:19px}
+.a .how{padding:18px 20px;font-size:20px;line-height:1.35;font-weight:600}
+
+/* B: matchbook */
+.b{background:oklch(84% .085 5);color:oklch(34% .13 22);font-family:Karla,sans-serif}
+.b .top{padding:26px 20px 16px;background:oklch(52% .2 25);color:oklch(94% .035 10)}
+.b h3{font:400 42px/1 Shrikhand}
+.b .top p{font-weight:600;margin-top:6px}
+.b .tabs{display:flex;justify-content:space-between;padding:12px 20px;font-weight:800;border-bottom:3px dashed}
+.b .tabs .on{text-decoration:underline;text-decoration-thickness:4px;text-underline-offset:6px}
+.b .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px 16px;padding:18px 20px}
+.b .cell svg{width:84px;height:104px}
+.b .cell b{display:block;font:400 23px/1.05 Shrikhand;margin-top:6px}
+.b .cell span{font-weight:600;font-size:16px}
+.b .go{position:absolute;inset:auto 0 0;height:74px;background:oklch(35% .075 165);color:oklch(94% .035 10);font:400 25px/1 Shrikhand;display:grid;place-items:center}
+.b .line{display:flex;gap:14px;padding:11px 20px;border-bottom:2px solid oklch(34% .13 22/.3);font-size:17px}
+.b .line b{font:400 23px/1.1 Shrikhand;width:74px;flex:none}
+.b .line strong{display:block;font-weight:800;font-size:19px;line-height:1.2}
+.b .how{padding:16px 20px;font-size:20px;font-weight:600;line-height:1.35}
+
+/* C: bar rail */
+.c{background:oklch(23% .035 265);color:oklch(94% .02 90);font-family:'Schibsted Grotesk',sans-serif}
+.c h3{font:800 56px/.9 'Big Shoulders Display';padding:28px 20px 12px}
+.c .tabs{display:flex;gap:20px;padding:0 20px 10px;font-size:17px;color:oklch(78% .03 265)}
+.c .tabs .on{color:oklch(83% .14 75);font-weight:700}
+.c .drink{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:9px 20px}
+.c .drink b{font:800 35px/1 'Big Shoulders Display';white-space:nowrap}
+.c .drink span{font-size:16px;color:oklch(78% .03 265);text-align:right}
+.c .go{position:absolute;inset:auto 20px 18px;height:58px;border-radius:8px;background:oklch(83% .14 75);color:oklch(23% .035 265);font-weight:700;font-size:19px;display:grid;place-items:center}
+.c .line{display:grid;grid-template-columns:104px 1fr;align-items:center;padding:9px 20px}
+.c .line b{font:800 46px/1 'Big Shoulders Display';color:oklch(83% .14 75)}
+.c .line b small{font-size:25px}
+.c .line strong{display:block;font-size:20px;line-height:1.2}
+.c .line span{font-size:16px;color:oklch(78% .03 265)}
+.c .how{padding:16px 20px;font-size:21px;line-height:1.35;font-weight:600}
+</style>
+</head>
+<body>
+<section class="look" id="a"><h2>A. Poured color</h2><p>Every drink is a block of its own color, in heavy type. A recipe becomes the drink itself, stacked in real proportions. Loud, and easy to spot across a dim room.</p><div class="pair"></div></section>
+<section class="look" id="b"><h2>B. Matchbook</h2><p>Pink, red and green, like a matchbook from a bar you half remember. Drinks sit in a grid with drawn glasses. The most playful, and the only light one.</p><div class="pair"></div></section>
+<section class="look" id="c"><h2>C. Bar rail</h2><p>Midnight blue with one amber accent and no pictures. Tall, narrow type fits the most drinks on screen and makes the amounts huge. The quickest to use with wet hands.</p><div class="pair"></div></section>
+<script>
+const drinks=[
+ ['Negroni','bitter, herbal, strong','#e0282e','#fff6ee',['#d3e6e3','#e0282e','#8c2f26']],
+ ['Army and Navy','sour, nutty','#f1df8a','#2c1c10',['#d3e6e3','#f3e67a','#efe6d2']],
+ ['Black Russian','sweet, coffee, strong','#4a281c','#fbeadb',['#dbe7e6','#381d14']],
+ ['Manhattan','herbal, strong','#a3441f','#fff3e6',['#b25f27','#8c2f26']],
+ ['Melon Glitter Drop','sweet, sour, fruity','#6fcf52','#0f2a0c',['#dbe7e6','#54c13d','#f3e67a','#d9c7ef']],
+ ['Trinidad Sour','sour, bitter, nutty','#c4581f','#fff6ee',['#7a2415','#efe6d2','#f3e67a','#b25f27']],
+ ['Boulevardier','bitter, herbal, strong','#d98a35','#2c1505',['#c06d28','#a8481f']]];
+const mai=[['1','oz','Aged rum','Mount Gay Eclipse','#c57f35','#241204',1],['1','oz','Black rum','Gosling’s Black Seal','#4d2417','#fbeadb',1],['¾','oz','Lime juice','Have it','#cfe08a','#1e2a08',.75],['½','oz','Triple sec','Swap: Grand Marnier','#f0b04a','#2c1a02',.5],['½','oz','Orgeat','Have it','#efe6d2','#2c1c10',.5]];
+const glass=c=>`<svg viewBox="8 18 44 60" aria-hidden="true"><clipPath id="g"><path d="M10 22H50L46.500 75H13.500Z"/></clipPath><g clip-path="url(#g)">${c.map((x,i)=>`<rect x="0" width="60" y="${75-(i+1)*46/c.length}" height="${46/c.length+.4}" fill="${x}"/>`).join('')}</g><path d="M10 22H50L46.500 75H13.500Z" fill="none" stroke="currentColor" stroke-width="2.500"/></svg>`;
+const how='Shake, serve over crushed ice. Garnish with a mint sprig.';
+const pair=(id,x,y)=>document.querySelector(`#${id} .pair`).innerHTML=`<div class="phone ${id}">${x}</div><div class="phone ${id}">${y}</div>`;
+const tabs='<div class="tabs"><span class="on">20 ready</span><span>2 swap</span><span>62 check</span></div>';
+pair('a',`<h3>Ready to pour</h3>${tabs}${drinks.map(d=>`<div class="drink" style="background:${d[2]};color:${d[3]}"><b>${d[0]}</b><span>${d[1]}</span></div>`).join('')}<div class="go">Surprise me</div>`,
+ `<h3>Mai Tai</h3>${[...mai].reverse().map(m=>`<div class="band" style="background:${m[4]};color:${m[5]};height:${m[6]*112+12}px"><b>${m[0]} ${m[1]}</b><span><strong>${m[2]}</strong>${m[3]}</span></div>`).join('')}<p class="how">${how}</p><div class="go">1 drink</div>`);
+pair('b',`<div class="top"><h3>Absinthe Minded</h3><p>20 drinks ready tonight</p></div><div class="tabs"><span class="on">Ready</span><span>Swap</span><span>Check</span><span>Missing</span></div><div class="grid">${drinks.slice(0,6).map(d=>`<div class="cell">${glass(d[4])}<b>${d[0]}</b><span>${d[1]}</span></div>`).join('')}</div><div class="go">Surprise me</div>`,
+ `<div class="top"><h3>Mai Tai</h3><p>Shaken. Contains tree nuts.</p></div>${mai.map(m=>`<div class="line"><b>${m[0]} ${m[1]}</b><div><strong>${m[2]}</strong>${m[3]}</div></div>`).join('')}<p class="how">${how}</p><div class="go">Make it for 1</div>`);
+pair('c',`<h3>What can I make?</h3>${tabs}${[...drinks,['Dry Martini','herbal, strong'],['Sazerac','herbal, strong'],['Old Pal','bitter, herbal']].filter(d=>d[0]!='Sazerac').map(d=>`<div class="drink"><b>${d[0]}</b><span>${d[1].split(', ').slice(0,2).join(', ')}</span></div>`).join('')}<div class="go">Surprise me</div>`,
+ `<h3>Mai Tai</h3><div class="tabs"><span class="on">1 drink</span><span>2</span><span>4</span><span>12</span></div>${mai.map(m=>`<div class="line"><b>${m[0]} <small>${m[1]}</small></b><div><strong>${m[2]}</strong><span>${m[3]}</span></div></div>`).join('')}<p class="how">${how}</p><div class="go">Shaken, 1 drink</div>`);
+document.querySelectorAll('svg').forEach((s,i)=>{const id='g'+i;s.querySelector('clipPath').id=id;s.querySelector('g').setAttribute('clip-path',`url(#${id})`)});
+</script>
+</body></html>
