@@ -87,6 +87,6 @@ const router = createHashRouter([
   },
 ]);
 
-export function App({ store, ready }: { store: BarStore; ready: Promise<void> }) {
-  return <BarProvider store={store} ready={ready}><RouterProvider router={router} /></BarProvider>;
+export function App({ store }: { store: BarStore }) {
+  return <BarProvider store={store}><RouterProvider router={router} /></BarProvider>;
 }

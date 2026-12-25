@@ -1,9 +1,9 @@
 import 'fake-indexeddb/auto';
 import { afterEach, beforeEach, expect, test } from 'vitest';
-import { openBarStore, type BarStore } from '../src/data';
+import { openBarStore, type LocalStore } from '../src/data';
 import { freshSeed, rawSeed } from './seed';
 
-let store: BarStore;
+let store: LocalStore;
 let name: string;
 let n = 0;
 

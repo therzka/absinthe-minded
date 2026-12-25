@@ -1,7 +1,15 @@
-import { Dexie, type Table } from 'dexie';
+import { Dexie, liveQuery, type Table } from 'dexie';
 import { parseBarFile, type BarFile, type Bottle, type Collection, type Id, type Ingredient, type PantryItem, type Recipe, type Substitution } from '../domain/schema';
 
-/** The only module that talks to the database. A future sync backend would replace this file. */
+/** What the screens need from storage. This file keeps it in the browser, sharedStore.ts in a claude.ai artifact. */
+export interface BarStore {
+  /** Calls `next` with everything, now and after each change. Returns a function that stops it. */
+  watch(next: (data: BarFile) => void, error: (e: unknown) => void): () => void;
+  updateBottle(id: Id, changes: Partial<Omit<Bottle, 'id'>>, newIngredient?: Ingredient): Promise<void>;
+  addBottle(bottle: Bottle, newIngredient?: Ingredient): Promise<void>;
+  deleteBottle(id: Id): Promise<void>;
+  setPantryStatus(ingredientId: Id, status: PantryItem['status']): Promise<void>;
+}
 
 const LISTS = [
   'ingredients', 'bottles', 'pantry', 'recipes', 'substitutions', 'collections', 'recipeUserData', 'makeLog',
@@ -60,27 +68,34 @@ export function openBarStore(name = 'absinthe-minded') {
     await db.transaction('rw', db.tables, () => write(data));
   }
 
+  /** Everything, in the same shape as the import file. */
+  function readAll(): Promise<BarFile> {
+    return db.transaction('r', db.tables, async () => {
+      const header = await db.header.get('header');
+      if (!header) throw new Error('The database has not been set up yet');
+      const lists: Record<string, unknown[]> = {};
+      for (const table of LISTS) {
+        const rows = await list(table).orderBy(':id').toArray();
+        lists[table] = rows.map(({ seq: _seq, ...row }) => row);
+      }
+      return { ...header.value, ...lists } as BarFile;
+    });
+  }
+
   return {
+    readAll,
+
+    watch(next: (data: BarFile) => void, error: (e: unknown) => void): () => void {
+      const subscription = liveQuery(readAll).subscribe(next, error);
+      return () => subscription.unsubscribe();
+    },
+
     /** Loads the seed on first launch only. Checking and writing share a transaction, so it cannot run twice. */
     async seedIfNeeded(seed: unknown): Promise<void> {
       if (await db.header.get('header')) return;
       const data = validate(seed);
       await db.transaction('rw', db.tables, async () => {
         if (!(await db.header.get('header'))) await write(data);
-      });
-    },
-
-    /** Everything, in the same shape as the import file. */
-    readAll(): Promise<BarFile> {
-      return db.transaction('r', db.tables, async () => {
-        const header = await db.header.get('header');
-        if (!header) throw new Error('The database has not been set up yet');
-        const lists: Record<string, unknown[]> = {};
-        for (const table of LISTS) {
-          const rows = await list(table).orderBy(':id').toArray();
-          lists[table] = rows.map(({ seq: _seq, ...row }) => row);
-        }
-        return { ...header.value, ...lists } as BarFile;
       });
     },
 
@@ -142,4 +157,4 @@ export function openBarStore(name = 'absinthe-minded') {
   };
 }
 
-export type BarStore = ReturnType<typeof openBarStore>;
+export type LocalStore = ReturnType<typeof openBarStore>;

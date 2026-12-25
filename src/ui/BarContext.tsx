@@ -1,4 +1,3 @@
-import { useLiveQuery } from 'dexie-react-hooks';
 import { createContext, use, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react';
 import type { BarStore } from '../data';
 import { loadVolumeSystem, saveVolumeSystem } from '../data/preferences';
@@ -51,12 +50,11 @@ export function useBar(): Bar {
   return bar;
 }
 
-export function BarProvider({ store, ready, children }: {
+export function BarProvider({ store, children }: {
   store: BarStore;
-  ready: Promise<void>;
   children: ReactNode;
 }) {
-  const [seeded, setSeeded] = useState(false);
+  const [data, setData] = useState<BarFile>();
   const [error, setError] = useState<string | null>(null);
   // Kept here so filters and search survive opening a recipe and coming back.
   const [filters, setFilters] = useState(NO_FILTERS);
@@ -66,11 +64,10 @@ export function BarProvider({ store, ready, children }: {
   const [toast, setToast] = useState<Toast | null>(null);
   const [volume, setVolumeState] = useState(loadVolumeSystem);
 
-  useEffect(() => {
-    ready.then(() => setSeeded(true), (e: unknown) => setError(e instanceof Error ? e.message : String(e)));
-  }, [ready]);
-
-  const data = useLiveQuery(async () => (seeded ? store.readAll() : undefined), [store, seeded]);
+  useEffect(
+    () => store.watch(setData, (e) => setError(e instanceof Error ? e.message : String(e))),
+    [store],
+  );
 
   useEffect(() => {
     if (!toast) return;
@@ -150,7 +147,8 @@ export function BarProvider({ store, ready, children }: {
     answerPantry, setBottleStock, addBottle, editBottle, deleteBottle,
   ]);
 
-  if (error) {
+  // Data that arrives late replaces the error, and an error after that leaves the last known stock on screen.
+  if (error && !data) {
     return (
       <main className="page" role="alert">
         <h1>Your bar could not be opened</h1>
