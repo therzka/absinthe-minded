@@ -22,17 +22,16 @@ export function Drinks() {
   return (
     <main id="main">
       <title>Drinks | Absinthe Minded</title>
-      <div className="inset back-bar"><BackButton /></div>
+      <div className="inset back-bar title-bar"><BackButton /><h1 tabIndex={-1}>Drinks</h1></div>
       <div className="inset">
-        <h1 tabIndex={-1}>Drinks</h1>
         <div className="segmented segmented-wide" role="group" aria-label="Show">
           <button type="button" aria-pressed={scope === 'now'} onClick={() => setScope('now')}>In stock ({now.length})</button>
           <button type="button" aria-pressed={scope === 'all'} onClick={() => setScope('all')}>All ({now.length + later.length})</button>
         </div>
         <div className="search-row">
           <label className="search">
-            <span>Search by name, ingredient or flavor</span>
-            <input type="search" value={search} onChange={(e) => setSearch(e.target.value)} autoComplete="off" enterKeyHint="search" />
+            <span className="visually-hidden">Search by name, ingredient or flavor</span>
+            <input type="search" placeholder="Search" value={search} onChange={(e) => setSearch(e.target.value)} autoComplete="off" enterKeyHint="search" />
           </label>
           <Filters doneLabel={`Show ${shown} ${shown === 1 ? 'drink' : 'drinks'}`} />
         </div>

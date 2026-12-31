@@ -69,7 +69,7 @@ export function Suggestion({ recipe, hasMore }: { recipe: Recipe | null; hasMore
         <h1 id="suggestion" tabIndex={-1}><span>How about{article(recipe.name)}</span> {recipe.name}</h1>
         <p><FlavorPills recipe={recipe} /></p>
       </div>
-      <Glass key={recipe.id} recipe={recipe} ingredients={ingredients} />
+      <Glass key={recipe.id} recipe={recipe} ingredients={ingredients} large />
       <p className="hero-contents">{contents(match, ingredients)}{recipe.testStatus === 'untested' && <span>Untested recipe</span>}</p>
       <div className="hero-actions">
         <Link className="button button-ink" to={`/drinks/${recipe.id}`} draggable={false}>Make this</Link>

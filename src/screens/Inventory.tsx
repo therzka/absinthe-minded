@@ -40,15 +40,15 @@ export function Inventory() {
   return (
     <main id="main" className="inset">
       <title>Inventory | Absinthe Minded</title>
-      <div className="back-bar"><BackButton /></div>
-      <div className="section-head">
+      <div className="back-bar title-bar">
+        <BackButton />
         <h1 tabIndex={-1}>Inventory</h1>
         <button type="button" className="button button-main" onClick={() => setEditing('new')}>Add an item</button>
       </div>
 
       <label className="search">
-        <span>Search everything</span>
-        <input type="search" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" enterKeyHint="search" />
+        <span className="visually-hidden">Search everything</span>
+        <input type="search" placeholder="Search" value={query} onChange={(e) => setQuery(e.target.value)} autoComplete="off" enterKeyHint="search" />
       </label>
 
       {!searching && (

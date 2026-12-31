@@ -89,25 +89,23 @@ function RecipeDetails({ recipe }: { recipe: Recipe }) {
       )}
 
       <section aria-labelledby="amounts">
-        <div className="section-head">
-          <h2 id="amounts" tabIndex={-1} aria-live="polite">For {servings} {servings === 1 ? 'drink' : 'drinks'}</h2>
-          <div className="segmented" role="group" aria-label="Show volumes in">
-            <button type="button" aria-pressed={volume === 'oz'} aria-label="Ounces, oz" onClick={() => setVolume('oz')}>oz</button>
-            <button type="button" aria-pressed={volume === 'ml'} aria-label="Millilitres, ml" onClick={() => setVolume('ml')}>ml</button>
-          </div>
-        </div>
-
-        <div className="servings" role="group" aria-label="Number of drinks">
-          <div className="segmented">
+        <h2 id="amounts" className="visually-hidden" tabIndex={-1} aria-live="polite">For {servings} {servings === 1 ? 'drink' : 'drinks'}</h2>
+        <div className="servings">
+          <div className="segmented" role="group" aria-label="Number of drinks">
             {QUICK_SERVINGS.map((n) => (
               <button key={n} type="button" aria-pressed={servings === n} aria-label={`${n} ${n === 1 ? 'drink' : 'drinks'}`} onClick={() => setServings(n)}>
                 {n}
               </button>
             ))}
           </div>
-          <div className="segmented">
+          <div className="segmented stepper">
             <button type="button" aria-label="One fewer drink" disabled={servings <= 1} onClick={() => setServings(servings - 1)}>−</button>
+            <span aria-hidden="true">{servings}</span>
             <button type="button" aria-label="One more drink" onClick={() => setServings(servings + 1)}>+</button>
+          </div>
+          <div className="segmented" role="group" aria-label="Show volumes in">
+            <button type="button" aria-pressed={volume === 'oz'} aria-label="Ounces, oz" onClick={() => setVolume('oz')}>oz</button>
+            <button type="button" aria-pressed={volume === 'ml'} aria-label="Millilitres, ml" onClick={() => setVolume('ml')}>ml</button>
           </div>
         </div>
 

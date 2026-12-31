@@ -91,7 +91,7 @@ function garnishFor(text: string, [x, y]: readonly [number, number]): ReactNode 
 }
 
 /** The drink in its glass. Each liquid is drawn in its real proportion, with the first ingredient at the bottom. */
-export function Glass({ recipe, ingredients }: { recipe: Recipe; ingredients: Map<string, Ingredient> }) {
+export function Glass({ recipe, ingredients, large = false }: { recipe: Recipe; ingredients: Map<string, Ingredient>; large?: boolean }) {
   const clip = useId();
   const name = shapeFor(recipe);
   const shape: GlassShape = SHAPES[name];
@@ -104,9 +104,12 @@ export function Glass({ recipe, ingredients }: { recipe: Recipe; ingredients: Ma
   const iced = name !== 'flute' && name !== 'shot' && /\bice\b/i.test(recipe.instructions);
   const fizzy = pours.some((p) => FIZZY.has(p.id));
 
+  // Short glasses leave the top of the canvas empty. A large picture crops that, keeping room for a garnish.
+  const crop = large ? Math.max(0, shape.rim[1] - 36) : 0;
+
   let y = shape.bottom;
   return (
-    <svg className={`glass glass-${name}`} viewBox="0 0 120 160" aria-hidden="true">
+    <svg className={`glass glass-${name}`} viewBox={`0 ${crop} 120 ${160 - crop}`} aria-hidden="true">
       <clipPath id={clip}><path d={shape.outline} /></clipPath>
       <g clipPath={`url(#${clip})`}>
         <rect className="glass-body" width="120" height="160" />
