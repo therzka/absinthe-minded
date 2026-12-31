@@ -1,3 +1,4 @@
+import './oldBrowsers';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import added from '../added-drinks.json';

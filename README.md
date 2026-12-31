@@ -19,7 +19,7 @@ There is no account or server. Changes are saved in your own browser, so anythin
 
 ## Put it on a tablet
 
-1. On the tablet, open Safari (iPad) or Chrome (Android) and go to `therzka.github.io/absinthe-minded`, or the address of your own copy.
+1. On the tablet, open Safari (iPad) or Chrome (Android) and go to `therzka.github.io/absinthe-minded`, or the address of your own copy. An old iPad works too, as long as it has iOS 12.2 or newer.
 2. Add it to the home screen, so it opens with one tap:
    - **iPad:** Share > **Add to Home Screen**. Leave **Open as Web App** on if you see it.
    - **Android:** the three-dot menu > **Add to Home screen**.

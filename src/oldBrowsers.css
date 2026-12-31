@@ -1,0 +1,75 @@
+/* Only old browsers get this file, on top of styles.css. See oldBrowsers.ts. */
+
+/* The same colors as in styles.css, without oklch. */
+:root {
+  --ground: #290d19;
+  --raised: #421d2d;
+  --line: #6b3c4f;
+  --control-line: #b58194;
+  --text: #fbf0e6;
+  --muted: #e0bebd;
+  --main: #ffa6ba;
+  --on-main: #370e21;
+}
+
+.pill { border: 1px solid; }
+.chip[aria-pressed='true']::before { content: '✓ '; }
+.sheet-body { -webkit-overflow-scrolling: touch; }
+
+/* No svh or dvh units. --screen is the window's real height. */
+.no-svh main > .hero:first-of-type:not(.recipe-hero) { min-height: calc(var(--screen) - var(--tabs-height)); }
+.no-svh .sheet { max-height: calc(var(--screen) * 0.85); }
+@media (orientation: landscape) and (min-width: 40rem) {
+  .no-svh .recipe-hero { height: calc(var(--screen) - var(--tabs-height)); }
+}
+
+/* Old browsers get the height of a stretched grid row wrong, so the glass on the home screen is sized another way. */
+@media not all and (orientation: landscape) and (min-width: 40rem) {
+  main > .hero:first-of-type:not(.recipe-hero) { display: flex; flex-direction: column; align-items: center; }
+  .hero:not(.recipe-hero) > .glass { flex: 1 0 8.5rem; min-height: 0; }
+}
+@media (orientation: landscape) and (min-width: 40rem) {
+  .hero:not(.recipe-hero) { position: relative; }
+  .hero:not(.recipe-hero) > .glass { position: absolute; top: 0; left: 0; height: 100%; min-height: 0; }
+}
+
+/* No <dialog> */
+.no-dialog dialog { display: none; }
+.no-dialog .sheet[open] { display: flex; position: fixed; right: 0; bottom: 0; left: 0; z-index: 6; }
+.sheet-backdrop { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 5; background: rgba(13, 1, 8, 0.75); }
+@media (orientation: landscape) and (min-width: 40rem) and (max-height: 40rem) {
+  .no-dialog .sheet[open] { left: var(--rail); }
+}
+
+/* No gap in flex rows, so the same spaces are made with margins. Rows that can wrap also need them below. */
+.no-flex-gap .chips { margin-bottom: -0.5rem; }
+.no-flex-gap .chips > * { margin: 0 0.5rem 0.5rem 0; }
+.no-flex-gap .pills { margin-bottom: -0.25rem; }
+.no-flex-gap .pills > * { margin: 0 0.25rem 0.25rem 0; }
+.no-flex-gap .hero-actions { margin: -0.3125rem 0; padding-right: calc(var(--gutter) - 0.3125rem); padding-left: calc(var(--gutter) - 0.3125rem); }
+.no-flex-gap .hero-actions > * { margin: 0.3125rem; }
+.no-flex-gap .confirm { margin-bottom: -0.75rem; }
+.no-flex-gap .confirm > * { margin: 0 0.75rem 0.75rem 0; }
+.no-flex-gap .section-head, .no-flex-gap .servings { margin-bottom: -0.5rem; }
+.no-flex-gap .section-head > *, .no-flex-gap .servings > * { margin-bottom: 0.5rem; }
+.no-flex-gap .section-head > :not(:last-child) { margin-right: 1rem; }
+.no-flex-gap .servings > :not(:last-child) { margin-right: 0.5rem; }
+.no-flex-gap .ingredients li { padding-bottom: 0.5rem; }
+.no-flex-gap .ingredients li > * { margin-bottom: 0.25rem; }
+.no-flex-gap .ingredients li > :not(:last-child) { margin-right: 0.75rem; }
+
+.no-flex-gap .toast > * + * { margin-left: 1rem; }
+.no-flex-gap .stock > li > * + *, .no-flex-gap .sheet-actions > * + * { margin-left: 0.75rem; }
+.no-flex-gap .search-row > * + * { margin-left: 0.5rem; }
+.no-flex-gap .ingredient-status > * + * { margin-left: 0.4rem; }
+.no-flex-gap .tile-status > * + * { margin-left: 0.3rem; }
+.no-flex-gap .chip-on svg { margin-left: 0.375rem; }
+.no-flex-gap .favorites-chip svg { margin-right: 0.375rem; }
+.no-flex-gap .filter-button svg, .no-flex-gap .tabs svg { margin-right: 0.5rem; }
+.no-flex-gap .back svg { margin-right: 0.25rem; }
+@media (max-width: 29.9rem) {
+  .no-flex-gap .tabs svg { margin-right: 0; }
+}
+@media (orientation: landscape) and (min-width: 40rem) and (max-height: 40rem) {
+  .no-flex-gap .tabs svg { margin: 0 0 0.25rem; }
+}
