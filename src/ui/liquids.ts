@@ -21,6 +21,16 @@ const COLORS: Record<string, string> = {
   'cranberry-juice': '#c31f3f', 'grapefruit-juice': '#f28d78',
   'soda-water': '#cfe3e6', tonic: '#cde4ec', 'ginger-beer': '#ead9a4', 'grapefruit-soda': '#f5b3a0',
   espresso: '#2e1710', 'hot-coffee': '#3a2014', 'hot-chocolate': '#6a3a25', water: '#c3dde3',
+  'vodka-vanilla': '#e6e3cf', mezcal: '#dfe3d3', 'rum-overproof': '#b5722c', 'whiskey-irish': '#cb8a3a',
+  'whisky-islay': '#d8a552', cognac: '#a9541f', pisco: '#e4e7d6',
+  'sherry-fino': '#e9dca0', 'lillet-blanc': '#ecdc9a', aperol: '#f2571f', 'amaro-nonino': '#a5521f',
+  amaretto: '#a85a24', maraschino: '#e6e9e4', 'chartreuse-green': '#a9c23f', 'chartreuse-yellow': '#e3cf3c',
+  'creme-de-violette': '#6b4fa0', 'creme-de-mure': '#4a1030', benedictine: '#c98f35', 'passion-fruit-liqueur': '#f08a2c',
+  'bitters-peychauds': '#c2203a',
+  'raspberry-syrup': '#c41e4a', 'cinnamon-syrup': '#b06a35', 'passion-fruit-syrup': '#eea02a', honey: '#dd9a26',
+  'tomato-juice': '#c43a22', 'peach-puree': '#f6c79a', 'passion-fruit-puree': '#efa628',
+  cola: '#3b1a12', 'cream-of-coconut': '#f5f1e6',
+  'olive-brine': '#c3c582', 'egg-white': '#f4efe0', worcestershire: '#3d2015', 'vanilla-sugar': '#efe8d6',
   cream: '#f6efdf', 'whole-milk': '#f3f0e6', 'drinking-chocolate': '#5b3020',
 };
 

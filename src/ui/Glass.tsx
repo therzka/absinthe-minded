@@ -37,7 +37,7 @@ const SHAPES = {
 } satisfies Record<string, GlassShape>;
 type ShapeName = keyof typeof SHAPES;
 
-const FIZZY = new Set(['sparkling-wine', 'soda-water', 'tonic', 'ginger-beer', 'grapefruit-soda']);
+const FIZZY = new Set(['sparkling-wine', 'soda-water', 'tonic', 'ginger-beer', 'grapefruit-soda', 'cola']);
 const HOT = new Set(['hot-coffee', 'hot-chocolate']);
 
 /** Uses the recipe's glass when it names one. Otherwise draws whatever suits the method. It is only a picture. */

@@ -1,5 +1,2486 @@
 {
-  "ingredients": [],
-  "pantry": [],
-  "recipes": []
+  "ingredients": [
+    {
+      "id": "vodka-vanilla",
+      "name": "Vanilla vodka",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "mezcal",
+      "name": "Mezcal",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "rum-overproof",
+      "name": "Overproof rum",
+      "category": "spirit",
+      "parentId": "rum",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "151"
+      ],
+      "note": null
+    },
+    {
+      "id": "whiskey-irish",
+      "name": "Irish whiskey",
+      "category": "spirit",
+      "parentId": "whiskey",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "whisky-islay",
+      "name": "Islay Scotch",
+      "category": "spirit",
+      "parentId": "whisky-scotch",
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "peated Scotch"
+      ],
+      "note": null
+    },
+    {
+      "id": "cognac",
+      "name": "Cognac",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "brandy"
+      ],
+      "note": null
+    },
+    {
+      "id": "pisco",
+      "name": "Pisco",
+      "category": "spirit",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "sherry-fino",
+      "name": "Fino sherry",
+      "category": "fortified-wine",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "lillet-blanc",
+      "name": "Lillet Blanc",
+      "category": "fortified-wine",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "aperol",
+      "name": "Aperol",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "amaro-nonino",
+      "name": "Amaro Nonino",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "amaretto",
+      "name": "Amaretto",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [
+        "tree-nuts"
+      ],
+      "aliases": [
+        "Disaronno"
+      ],
+      "note": "Often made from apricot kernels, sometimes from almonds. Check the label."
+    },
+    {
+      "id": "maraschino",
+      "name": "Maraschino liqueur",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Luxardo"
+      ],
+      "note": null
+    },
+    {
+      "id": "chartreuse-green",
+      "name": "Green Chartreuse",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "chartreuse-yellow",
+      "name": "Yellow Chartreuse",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "creme-de-violette",
+      "name": "Crème de violette",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "creme-de-mure",
+      "name": "Crème de mûre",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "blackberry liqueur"
+      ],
+      "note": null
+    },
+    {
+      "id": "benedictine",
+      "name": "Bénédictine",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "passion-fruit-liqueur",
+      "name": "Passion fruit liqueur",
+      "category": "liqueur",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Passoã"
+      ],
+      "note": null
+    },
+    {
+      "id": "bitters-peychauds",
+      "name": "Peychaud’s bitters",
+      "category": "bitters",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "raspberry-syrup",
+      "name": "Raspberry syrup",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "cinnamon-syrup",
+      "name": "Cinnamon syrup",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "passion-fruit-syrup",
+      "name": "Passion fruit syrup",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "honey",
+      "name": "Honey",
+      "category": "syrup",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "tomato-juice",
+      "name": "Tomato juice",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "peach-puree",
+      "name": "White peach purée",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "passion-fruit-puree",
+      "name": "Passion fruit purée",
+      "category": "juice",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "cola",
+      "name": "Cola",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Coke"
+      ],
+      "note": null
+    },
+    {
+      "id": "cream-of-coconut",
+      "name": "Cream of coconut",
+      "category": "mixer",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [
+        "Coco López"
+      ],
+      "note": null
+    },
+    {
+      "id": "olive-brine",
+      "name": "Olive brine",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "egg-white",
+      "name": "Egg white",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "worcestershire",
+      "name": "Worcestershire sauce",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "basil",
+      "name": "Basil",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "ginger",
+      "name": "Fresh ginger",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    },
+    {
+      "id": "vanilla-sugar",
+      "name": "Vanilla sugar",
+      "category": "pantry",
+      "parentId": null,
+      "contains": [],
+      "mayContain": [],
+      "aliases": [],
+      "note": null
+    }
+  ],
+  "pantry": [
+    {
+      "ingredientId": "bitters-peychauds",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "raspberry-syrup",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "cinnamon-syrup",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "passion-fruit-syrup",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "honey",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "tomato-juice",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "peach-puree",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "passion-fruit-puree",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "cola",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "cream-of-coconut",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "olive-brine",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "egg-white",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "worcestershire",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "basil",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "ginger",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    },
+    {
+      "ingredientId": "vanilla-sugar",
+      "status": "unknown",
+      "onShoppingList": false,
+      "notes": null
+    }
+  ],
+  "recipes": [
+    {
+      "id": "old-fashioned",
+      "name": "Old Fashioned",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [
+            "whiskey-rye"
+          ],
+          "note": null
+        },
+        {
+          "ingredientId": "sugar-cube",
+          "amount": 1,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange peel",
+      "instructions": "Muddle the sugar and bitters with a splash of water, add whiskey and ice, stir, orange peel",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/old-fashioned/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "aperol-spritz",
+      "name": "Aperol Spritz",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "aperol",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": "orange slice",
+      "instructions": "Build in a wine glass over ice, stir gently, orange slice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/aperol-spritz/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "amaretto-sour",
+      "name": "Amaretto Sour",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "amaretto",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Cask proof"
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Rich: two parts sugar to one part water"
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "lemon peel and cherry",
+      "instructions": "Shake without ice, shake again with ice, strain over fresh ice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://jeffreymorgenthaler.com/i-make-the-best-amaretto-sour-in-the-world",
+      "notes": "Contains raw egg white.",
+      "tags": []
+    },
+    {
+      "id": "gimlet",
+      "name": "Gimlet",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "lime wheel",
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/gimlet/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "bloody-mary",
+      "name": "Bloody Mary",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "tomato-juice",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "worcestershire",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "celery and lemon wedge",
+      "instructions": "Season with hot sauce, celery salt and pepper, stir gently with ice, pour into a rocks glass",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/bloody-mary/",
+      "notes": null,
+      "tags": [
+        "spicy"
+      ]
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "sherry-fino",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Rich: two parts sugar to one part water"
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-orange",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Stir, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/bamboo/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "zombie",
+      "name": "Zombie",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-aged",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Jamaican"
+        },
+        {
+          "ingredientId": "rum-aged",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Puerto Rican"
+        },
+        {
+          "ingredientId": "rum-overproof",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "falernum",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grapefruit-juice",
+          "amount": 2,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cinnamon-syrup",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "grenadine",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "absinthe",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 1,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "highball",
+      "garnish": "mint sprig",
+      "instructions": "Shake, strain over crushed ice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/zombie/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "penicillin",
+      "name": "Penicillin",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whisky-scotch",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "glenmorangie"
+          ],
+          "alternativeIngredientIds": [],
+          "note": "Blended"
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "honey-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "ginger",
+          "amount": 3,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Slices"
+        },
+        {
+          "ingredientId": "whisky-islay",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "candied ginger",
+      "instructions": "Muddle the ginger, add everything but the Islay Scotch, shake, fine-strain over ice, float the Islay Scotch",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/penicillin/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "pisco-sour",
+      "name": "Pisco Sour",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "pisco",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 0.5,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "Angostura bitters",
+      "instructions": "Dry shake, shake again cold, strain, dot with Angostura bitters",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/pisco-sour/",
+      "notes": "Contains raw egg white.",
+      "tags": []
+    },
+    {
+      "id": "clover-club",
+      "name": "Clover Club",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "raspberry-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "coupe",
+      "garnish": "raspberries",
+      "instructions": "Shake, strain, dry shake, pour",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/clover-club/",
+      "notes": "Contains raw egg white.",
+      "tags": []
+    },
+    {
+      "id": "gin-fizz",
+      "name": "Gin Fizz",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "egg-white",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "highball",
+      "garnish": null,
+      "instructions": "Dry shake, shake again cold, strain, top with soda",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://tasteofhome.com/recipes/gin-fizz",
+      "notes": "Contains raw egg white.",
+      "tags": []
+    },
+    {
+      "id": "pornstar-martini",
+      "name": "Pornstar Martini",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka-vanilla",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "passion-fruit-liqueur",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "passion-fruit-puree",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vanilla-sugar",
+          "amount": 2,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "coupe",
+      "garnish": "half a passion fruit",
+      "instructions": "Shake all but the wine, strain, serve the wine on the side",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/pornstar-martini/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "gin-basil-smash",
+      "name": "Gin Basil Smash",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "basil",
+          "amount": 10,
+          "unit": "leaf",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake hard with the basil, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/gin-basil-smash/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "vodka-martini",
+      "name": "Vodka Martini",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "lemon peel or olive",
+      "instructions": "Stir, strain, lemon peel or olive",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://themanual.com/food-and-drink/how-to-make-a-vodka-martini",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vodka",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lillet-blanc",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "lemon peel",
+      "instructions": "Shake, strain, lemon peel",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/vesper/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "last-word",
+      "name": "Last Word",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "chartreuse-green",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/last-word/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "paper-plane",
+      "name": "Paper Plane",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "amaro-nonino",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/nonino-amaro-paper-plane/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "aviation",
+      "name": "Aviation",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "creme-de-violette",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "cherry",
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/aviation/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "scotch-sour",
+      "name": "Scotch Sour",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whisky-scotch",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "glenmorangie"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "orange slice and cherry",
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://www.compassboxwhisky.com/cocktails/scotch-whisky-sour",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "brandy-crusta",
+      "name": "Brandy Crusta",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 1.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "maraschino",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-aromatic",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [
+            "bitters-angostura"
+          ],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "sugared rim and orange peel",
+      "instructions": "Stir, strain into a sugar-rimmed glass, orange peel",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/brandy-crusta/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "milano-torino",
+      "name": "Milano Torino",
+      "menuSection": "Campari",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "campari",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "campari-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange slice",
+      "instructions": "Stir, strain over ice, orange slice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://www.diffordsguide.com/cocktails/recipe/3495/milano-torino-mi-to",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "bramble",
+      "name": "Bramble",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "creme-de-mure",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "blackberries and lemon wheel",
+      "instructions": "Shake the gin, lemon and syrup, strain over crushed ice, drizzle the crème de mûre on top",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/bramble/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "champagne-cocktail",
+      "name": "Champagne Cocktail",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "sugar-cube",
+          "amount": 1,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-angostura",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 0.3333,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "flute",
+      "garnish": "orange peel and cherry",
+      "instructions": "Soak the sugar cube with the bitters, add the cognac, top with the wine",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/champagne-cocktail/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "cuba-libre",
+      "name": "Cuba Libre",
+      "menuSection": "Plantation rum and cachaça",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-white",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "plantation-3-stars"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.3333,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "highball",
+      "garnish": "lime wedge",
+      "instructions": "Build over ice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/cuba-libre/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "pina-colada",
+      "name": "Piña Colada",
+      "menuSection": "Plantation rum and cachaça",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "rum-white",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "plantation-3-stars"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "pineapple-juice",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cream-of-coconut",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "highball",
+      "garnish": "pineapple wedge or cherry",
+      "instructions": "Blend with crushed ice until smooth",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pi%C3%B1a_colada",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "east-8-hold-up",
+      "name": "East 8 Hold Up",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "pineapple-juice",
+          "amount": 0.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "simple-syrup",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Rich: two parts sugar to one part water"
+        },
+        {
+          "ingredientId": "passion-fruit-syrup",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": "pineapple and lime wedges",
+      "instructions": "Shake, strain over ice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://www.diffordsguide.com/cocktails/recipe/3519/east-8-hold-up-cocktail",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "vieux-carre",
+      "name": "Vieux Carré",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-rye",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "wild-turkey-101-rye"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cognac",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-sweet",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "martini-rossi-rosso"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "benedictine",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "bitters-peychauds",
+          "amount": 2,
+          "unit": "dash",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "orange peel and cherry",
+      "instructions": "Stir, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/vieux-carre/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "bellini",
+      "name": "Bellini",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "peach-puree",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 3.3333,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": "flute",
+      "garnish": null,
+      "instructions": "Stir gently with ice, strain into a flute",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/bellini/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "sidecar",
+      "name": "Sidecar",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "cognac",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 0.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/sidecar/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "naked-and-famous",
+      "name": "Naked and Famous",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "mezcal",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "chartreuse-yellow",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "aperol",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Shake, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/naked-and-famous/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "white-russian",
+      "name": "White Russian",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "coffee-liqueur",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": null,
+      "instructions": "Build over ice, float the cream",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://www.kahlua.com/en/drinks/white-russian/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "long-island-iced-tea",
+      "name": "Long Island Iced Tea",
+      "menuSection": "Shaken, tall and stirred",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "gin",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "tequila",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "rum-white",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "plantation-3-stars"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "triple-sec",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lemon-juice",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cola",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "shake",
+      "glass": "highball",
+      "garnish": "lemon wedge",
+      "instructions": "Shake all but the cola, strain over ice, top with the cola",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://preppykitchen.com/long-island-iced-tea/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mimosa",
+      "name": "Mimosa",
+      "menuSection": "Bubbles",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "orange-juice",
+          "amount": 2.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sparkling-wine",
+          "amount": 2.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "flute",
+      "garnish": "orange peel",
+      "instructions": "Pour the juice, top gently with the wine",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/mimosa/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "screwdriver",
+      "name": "Screwdriver",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "orange-juice",
+          "amount": 3.3333,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "highball",
+      "garnish": "orange slice",
+      "instructions": "Build over ice, orange slice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Screwdriver_(cocktail)",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "irish-coffee",
+      "name": "Irish Coffee",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-irish",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "hot-coffee",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cream",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Chilled"
+        }
+      ],
+      "method": "build",
+      "glass": "mug",
+      "garnish": null,
+      "instructions": "Stir the whiskey and sugar into the coffee, float the cream over the back of a spoon",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/irish-coffee/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "mint-julep",
+      "name": "Mint Julep",
+      "menuSection": "Wild Turkey rye",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 2,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "mint",
+          "amount": 4,
+          "unit": "piece",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Sprigs"
+        },
+        {
+          "ingredientId": "sugar",
+          "amount": 1,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Powdered"
+        },
+        {
+          "ingredientId": "water",
+          "amount": 2,
+          "unit": "tsp",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "muddle",
+      "glass": null,
+      "garnish": "mint sprig",
+      "instructions": "Muddle the mint, sugar and water gently, fill with crushed ice, add the bourbon, stir until frosted",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://iba-world.com/iba-cocktail/mint-julep/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "hot-toddy",
+      "name": "Hot Toddy",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "whiskey-bourbon",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [
+            "whiskey-rye"
+          ],
+          "note": null
+        },
+        {
+          "ingredientId": "honey",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "water",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Hot"
+        }
+      ],
+      "method": "build",
+      "glass": "mug",
+      "garnish": "lemon wheel and cinnamon stick",
+      "instructions": "Stir the whiskey and honey with the hot water",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://punchdrink.com/recipes/hot-toddy/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "dirty-martini",
+      "name": "Dirty Martini",
+      "menuSection": "Bombay Sapphire gin",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "gin",
+          "amount": 2.25,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "bombay-sapphire"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "vermouth-dry",
+          "amount": 1,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "carpano-dry"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "olive-brine",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "stir",
+      "glass": null,
+      "garnish": "olives",
+      "instructions": "Stir, strain",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://vinepair.com/cocktail-recipe/the-dirty-martini/",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "cape-codder",
+      "name": "Cape Codder",
+      "menuSection": "Tito’s vodka",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "vodka",
+          "amount": 1.6667,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "titos-1"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "cranberry-juice",
+          "amount": 3.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "build",
+      "glass": "highball",
+      "garnish": "lime wedge",
+      "instructions": "Build over ice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://www.diffordsguide.com/cocktails/recipe/368/cape-codder",
+      "notes": null,
+      "tags": []
+    },
+    {
+      "id": "ranch-water",
+      "name": "Ranch Water",
+      "menuSection": "Silver tequila",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "tequila",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [
+            "green-swing-top-tequila",
+            "milagro-silver"
+          ],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "lime-juice",
+          "amount": 1.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "soda-water",
+          "amount": 4,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": "Topo Chico"
+        }
+      ],
+      "method": "build",
+      "glass": null,
+      "garnish": "lime wedge",
+      "instructions": "Build over ice",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://www.loveandlemons.com/ranch-water/",
+      "notes": null,
+      "tags": []
+    }
+  ]
 }
