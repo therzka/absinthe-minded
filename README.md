@@ -5,6 +5,10 @@ A home bar app that suggests a cocktail you can make from what you have. It is m
 **[Try the example](https://therzka.github.io/absinthe-minded/)** or **[make your own copy](https://github.com/new?template_owner=therzka&template_name=absinthe-minded)**
 
 <p>
+  <a href="https://therzka.github.io/absinthe-minded/"><img src="docs/sizzle-reel.webp" width="320" alt="Short video of the app: it suggests drinks, marks what is in stock, lists 48 drinks to make now, and scales a recipe to twelve"></a>
+</p>
+
+<p>
   <img src="docs/home.png" width="260" alt="Home screen suggesting a drink on a bold poster color">
   <img src="docs/drinks.png" width="260" alt="Grid of drinks that can be made now, with search and filters">
   <img src="docs/recipe.png" width="260" alt="Recipe with amounts and what is in stock">
