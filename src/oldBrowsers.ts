@@ -26,11 +26,34 @@ function addStyles() {
 
   if (!CSS.supports('height', '1svh')) {
     root.classList.add('no-svh');
-    const measure = () => root.style.setProperty('--screen', `${window.innerHeight}px`);
+    let width = 0;
+    let height = 0;
+    // The smallest height seen at this width, so the page holds still while Safari's toolbar comes and goes.
+    const measure = () => {
+      if (window.innerWidth !== width) height = Infinity;
+      width = window.innerWidth;
+      if (document.activeElement?.matches('input, select') && height !== Infinity) return;
+      height = Math.min(height, window.innerHeight);
+      root.style.setProperty('--screen', `${height}px`);
+    };
     measure();
     // Runs before the app's own resize listener, which reads the new height.
     window.addEventListener('resize', measure);
   }
+}
+
+/** Without `preventScroll`, focusing the new screen's heading moves the page. */
+function addPreventScroll() {
+  let supported = false;
+  const probe = document.createElement('i');
+  probe.focus(Object.defineProperty({}, 'preventScroll', { get: () => { supported = true; return true; } }));
+  if (supported) return;
+  const { focus } = HTMLElement.prototype;
+  HTMLElement.prototype.focus = function (options) {
+    const { scrollX, scrollY } = window;
+    focus.call(this);
+    if (options?.preventScroll) window.scrollTo(scrollX, scrollY);
+  };
 }
 
 /** Swiping listens for pointer events, so touches are passed on as those. */
@@ -69,7 +92,7 @@ function addDialog() {
       this.setAttribute('aria-modal', 'true');
       this.tabIndex = -1;
       this.style.outline = 'none';
-      this.focus();
+      this.focus({ preventScroll: true });
 
       closers.set(this, () => {
         backdrop.remove();
@@ -89,6 +112,7 @@ function addDialog() {
 if (import.meta.env.LEGACY) {
   addBigInt();
   addStyles();
+  addPreventScroll();
   addPointerEvents();
   addDialog();
 }
