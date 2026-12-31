@@ -2481,6 +2481,47 @@
       "sourceUrl": "https://www.loveandlemons.com/ranch-water/",
       "notes": null,
       "tags": []
+    },
+    {
+      "id": "mangled-frog",
+      "name": "Mangled Frog Shot",
+      "menuSection": "After dinner",
+      "servings": 1,
+      "ingredients": [
+        {
+          "ingredientId": "grenadine",
+          "amount": 0.25,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "melon-liqueur",
+          "amount": 0.75,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        },
+        {
+          "ingredientId": "irish-cream",
+          "amount": 0.5,
+          "unit": "oz",
+          "preferredBottleIds": [],
+          "alternativeIngredientIds": [],
+          "note": null
+        }
+      ],
+      "method": "layer",
+      "glass": "shot",
+      "garnish": null,
+      "instructions": "Layer in that order over the back of a spoon",
+      "origin": "chat",
+      "testStatus": "standard",
+      "sourceUrl": "https://dishesdelish.com/mangled-frog-shot/",
+      "notes": "Close match to the source, not an exact copy.",
+      "tags": []
     }
   ]
 }

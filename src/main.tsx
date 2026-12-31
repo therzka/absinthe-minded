@@ -14,7 +14,7 @@ import './styles.css';
 /** Recipes taken out of the app. bar-data.json stays as it was, so they are removed after it loads. */
 const REMOVED_RECIPES = [
   'clarified-mexican-chocolate-punch',
-  // Shots
+  // Shots. The Mangled Frog Shot came back, from added-drinks.json, as mangled-frog.
   'b-52', 'baby-guinness', 'mangled-frog-shot', 'melon-cream-shot',
 ];
 
