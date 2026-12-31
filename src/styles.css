@@ -251,8 +251,18 @@ button.stock-name strong { text-decoration: underline; text-decoration-color: va
   .tabs a { flex-direction: column; gap: 0; font-size: 0.875rem; line-height: 1.3; }
   .tabs a[aria-current] { text-underline-offset: 0.2em; }
   .tabs svg { width: 1.375rem; height: 1.375rem; }
-  .title-bar h1 { font-size: 1.625rem; }
-  .title-bar .button { padding-inline: 0.875rem; }
+  /* Every control stays on one line, so the buttons share the width instead of wrapping. */
+  .servings { flex-wrap: nowrap; }
+  .servings .segmented { flex: 2 1 0; min-width: 0; }
+  .servings .segmented:first-child { flex-grow: 4; }
+  .servings .stepper { flex-grow: 3; }
+  .servings .segmented > * { flex: 1 1 0; min-width: 0; padding: 0; }
+  .segmented-wide button { padding-inline: 0.125rem; font-size: min(1rem, 3.8vw); white-space: nowrap; }
+  .title-bar { flex-wrap: nowrap; }
+  .title-bar h1 { font-size: min(1.625rem, calc(7.5vw - 0.45rem)); }
+  .title-bar .button { padding-inline: 0.75rem; font-size: 1rem; }
+  .hero-actions { flex-wrap: nowrap; }
+  .hero-actions .button { min-width: 0; padding-inline: 0.5rem; }
 }
 @media (min-width: 640px) {
   .tiles { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); }
