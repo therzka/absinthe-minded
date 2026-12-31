@@ -10,9 +10,8 @@ export function BackButton({ toPrevious = false }: { toPrevious?: boolean }) {
   };
 
   return (
-    <button type="button" className="back" aria-label={toPrevious ? undefined : 'Back to home'} onClick={goBack}>
-      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.500 4 L6.500 10 L12.500 16" /></svg>
-      Back
+    <button type="button" className="back" aria-label={toPrevious ? 'Back' : 'Back to home'} onClick={goBack}>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10 H3.500 M9.500 4 L3.500 10 L9.500 16" /></svg>
     </button>
   );
 }

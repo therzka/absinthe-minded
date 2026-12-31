@@ -61,6 +61,9 @@ button, input, select { margin: 0; -webkit-appearance: none; }
 .no-flex-gap .section-head > :not(:last-child) { margin-right: 1rem; }
 .no-flex-gap .servings > :not(:last-child) { margin-right: 0.5rem; }
 .no-flex-gap .ingredients li { padding-bottom: 0.5rem; }
+@media (orientation: portrait) and (min-width: 480px) {
+  .no-flex-gap .ingredients li { padding-bottom: 0.2rem; }
+}
 .no-flex-gap .ingredients li > * { margin-bottom: 0.25rem; }
 .no-flex-gap .ingredients li > :not(:last-child) { margin-right: 0.75rem; }
 
@@ -72,7 +75,6 @@ button, input, select { margin: 0; -webkit-appearance: none; }
 .no-flex-gap .chip-on svg { margin-left: 0.375rem; }
 .no-flex-gap .favorites-chip svg { margin-right: 0.375rem; }
 .no-flex-gap .filter-button svg, .no-flex-gap .tabs svg { margin-right: 0.5rem; }
-.no-flex-gap .back svg { margin-right: 0.25rem; }
 @media (max-width: 479px) {
   .no-flex-gap .tabs svg { margin-right: 0; }
 }
