@@ -63,9 +63,10 @@ function garnishFor(text: string, [x, y]: readonly [number, number]): ReactNode 
   if (/peel/i.test(text)) {
     const [skin, pith] = /orange/i.test(text) ? ['#f08a1c', '#ffd9a0'] : ['#f2cf2e', '#fff3b8'];
     return (
-      <g transform={`translate(${x - 6} ${y + 2})`}>
-        <path d="M-15 20 Q-24 -12 8 -24 Q24 -29 27 -15 Q28 -6 17 -8 Q-3 -9 -3 18 Q-3 27 -9 27 Q-14 26 -15 20 Z" fill={skin} />
-        <path d="M-9 19 Q-14 -7 10 -16 Q19 -19 21 -14" fill="none" stroke={pith} strokeWidth="3" strokeLinecap="round" />
+      // A loose twist hanging on the rim, with the pale inside showing where it turns back. Lower on tall glasses, to stay on the canvas.
+      <g transform={`translate(${x} ${Math.max(y, 26)})`}>
+        <path d="M20 -8 C20 -20 2 -18 -8 -28 C-10 -20 -10 -18 -10 -14 C-8 -8 12 -10 20 -2 Z M20 3 C20 -4 -10 2 -10 12 V22 C-8 14 20 12 20 4 Z" fill={pith} />
+        <path d="M-10 -18 C-10 -6 20 -14 20 -6 V6 C20 0 -10 8 -10 -6 Z M-10 11 C-10 24 12 18 22 34 C8 32 -10 36 -10 23 Z" fill={skin} />
       </g>
     );
   }
