@@ -2,7 +2,7 @@
 
 A home bar app that suggests a cocktail you can make from what you have. It is made to sit on the bar on a small tablet, upright or sideways, and works on a phone too.
 
-**[Try the example](https://therzka.github.io/absinthe-minded/)**
+**[Try the example](https://therzka.github.io/absinthe-minded/)** or **[make your own copy](https://github.com/new?template_owner=therzka&template_name=absinthe-minded)**
 
 <p>
   <img src="docs/home.png" width="260" alt="Home screen suggesting a drink on a bold poster color">
@@ -45,6 +45,8 @@ npm run dev
 
 ## Make it your bar
 
+This is a template repository. Choose **Use this template** > **Create a new repository** to start your own copy, public or private.
+
 - `bar-data.json` is the starting bar: ingredients, bottles, pantry and recipes. Replace its contents with your own. The tests use their own sample bar, so they keep passing.
 - `added-drinks.json` is for drinks added later, in the same format. The next load picks them up without touching changes already saved in the browser.
 - With Claude Code, the [add-bar-cocktails](.claude/skills/add-bar-cocktails/SKILL.md) skill adds a drink for you: "add a Paper Plane".
@@ -52,7 +54,12 @@ npm run dev
 
 The starting data is copied into the browser on the first visit only. After changing `bar-data.json`, clear the site's data to see it.
 
-To publish your own copy, fork the repository, turn on Actions, and choose **GitHub Actions** under **Settings > Pages > Source**. Every push to `main` then updates the site.
+### Give it a website
+
+1. In your copy, go to **Settings > Pages** and set **Source** to **GitHub Actions**.
+2. Go to **Actions > Deploy to GitHub Pages** and choose **Run workflow**. After this, every push to `main` updates the site.
+
+A private copy can have a website too, but GitHub Pages needs a paid plan for that. The site itself is still open to anyone with the link, including your bar list.
 
 ## How it is built
 
