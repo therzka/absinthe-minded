@@ -89,14 +89,14 @@
       "note": null
     },
     {
-      "id": "mezcal-chili",
-      "name": "Thai chili-infused mezcal",
+      "id": "mezcal",
+      "name": "Mezcal",
       "category": "spirit",
       "parentId": null,
       "contains": [],
       "mayContain": [],
       "aliases": [],
-      "note": "Taste first. If it is very hot, use half mezcal and half tequila."
+      "note": null
     },
     {
       "id": "rum",
@@ -1018,10 +1018,10 @@
       "addedOn": "2026-12-21"
     },
     {
-      "id": "thai-chili-mezcal",
-      "name": "Thai chili-infused mezcal",
+      "id": "mezcal-1",
+      "name": "Mezcal",
       "brand": null,
-      "ingredientId": "mezcal-chili",
+      "ingredientId": "mezcal",
       "sizeMl": null,
       "abv": null,
       "fillPercent": null,
@@ -1031,8 +1031,8 @@
       "useInMixing": true,
       "identification": "owner",
       "needsReview": true,
-      "reviewQuestion": "Is this one bottle of chili-infused mezcal? It was listed as “Thai chili and infused mezcal”.",
-      "notes": "Taste for heat first.",
+      "reviewQuestion": "What brand is it?",
+      "notes": null,
       "photo": null,
       "addedOn": "2026-12-21"
     },
@@ -1828,7 +1828,7 @@
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 1,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -1863,7 +1863,7 @@
       "origin": "menu",
       "testStatus": "standard",
       "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "notes": null,
       "tags": []
     },
     {
@@ -4121,13 +4121,13 @@
       "tags": []
     },
     {
-      "id": "thai-chili-mezcal-margarita",
-      "name": "Thai Chili Mezcal Margarita",
+      "id": "mezcal-margarita",
+      "name": "Mezcal Margarita",
       "menuSection": "Shaken, tall and stirred",
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 2,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -4166,7 +4166,7 @@
       "origin": "menu",
       "testStatus": "standard",
       "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "notes": null,
       "tags": []
     },
     {
@@ -4176,7 +4176,7 @@
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 2,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -4207,7 +4207,7 @@
       "origin": "menu",
       "testStatus": "standard",
       "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "notes": null,
       "tags": []
     },
     {
@@ -4217,7 +4217,7 @@
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 1,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -4240,7 +4240,7 @@
       "origin": "menu",
       "testStatus": "standard",
       "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "notes": null,
       "tags": []
     },
     {
@@ -5206,7 +5206,7 @@
           "note": null
         },
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 2,
           "unit": "oz",
           "preferredBottleIds": [],

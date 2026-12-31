@@ -60,11 +60,11 @@ describe('ingredient hierarchy', () => {
     expect(line(d, 'rosita', 'tequila-reposado').status).toBe('missing');
   });
 
-  test('an infused spirit does not satisfy its plain kind', () => {
+  test('a flavored spirit does not satisfy its plain kind', () => {
     const d = seedWith((data) => {
       finish('bombay-sapphire', 'freeland-forest-gin')(data);
-      data.ingredients.push({ ...find(data.ingredients, 'gin'), id: 'gin-infused', name: 'Infused gin' });
-      data.bottles.push({ ...find(data.bottles, 'midori'), id: 'infused', ingredientId: 'gin-infused' });
+      data.ingredients.push({ ...find(data.ingredients, 'gin'), id: 'gin-flavored', name: 'Flavored gin' });
+      data.bottles.push({ ...find(data.bottles, 'midori'), id: 'flavored', ingredientId: 'gin-flavored' });
     });
     expect(line(d, 'negroni', 'gin').status).toBe('missing');
   });

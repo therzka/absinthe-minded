@@ -4,7 +4,6 @@ import type { Ingredient, Unit } from '../domain/schema';
 const COLORS: Record<string, string> = {
   vodka: '#dbe7e6', gin: '#d3e6e3', cachaca: '#e3e6cd',
   tequila: '#e9dfb4', 'tequila-silver': '#dfe6d6', 'tequila-reposado': '#e8c983', 'tequila-anejo': '#cf9147',
-  'mezcal-chili': '#e9a463',
   rum: '#c98a3f', 'rum-white': '#e6e5d3', 'rum-aged': '#c57f35', 'rum-black': '#4d2417',
   whiskey: '#b9682a', 'whiskey-rye': '#b25f27', 'whiskey-bourbon': '#c06d28', 'whisky-scotch': '#d0923f',
   absinthe: '#b5d65a',

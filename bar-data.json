@@ -89,16 +89,6 @@
       "note": null
     },
     {
-      "id": "mezcal-chili",
-      "name": "Thai chili-infused mezcal",
-      "category": "spirit",
-      "parentId": null,
-      "contains": [],
-      "mayContain": [],
-      "aliases": [],
-      "note": "Taste first. If it is very hot, use half mezcal and half tequila."
-    },
-    {
       "id": "rum",
       "name": "Rum",
       "category": "spirit",
@@ -999,25 +989,6 @@
       "addedOn": "2026-12-21"
     },
     {
-      "id": "thai-chili-mezcal",
-      "name": "Thai chili-infused mezcal",
-      "brand": null,
-      "ingredientId": "mezcal-chili",
-      "sizeMl": null,
-      "abv": null,
-      "fillPercent": null,
-      "fillSource": "unknown",
-      "status": "in-stock",
-      "useFirst": false,
-      "useInMixing": true,
-      "identification": "owner",
-      "needsReview": true,
-      "reviewQuestion": "Is this one bottle of chili-infused mezcal? It was listed as “Thai chili and infused mezcal”.",
-      "notes": "Taste for heat first.",
-      "photo": null,
-      "addedOn": "2026-12-21"
-    },
-    {
       "id": "rl-seales-12",
       "name": "R.L. Seale’s 12 Year",
       "brand": "R.L. Seale’s",
@@ -1790,7 +1761,7 @@
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 1,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -1824,8 +1795,8 @@
       "instructions": "Stir, serve over ice, orange peel",
       "origin": "menu",
       "testStatus": "standard",
-      "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "sourceUrl": "https://vinepair.com/cocktail-recipe/the-mezcal-negroni-recipe/",
+      "notes": null,
       "tags": []
     },
     {
@@ -4083,13 +4054,13 @@
       "tags": []
     },
     {
-      "id": "thai-chili-mezcal-margarita",
-      "name": "Thai Chili Mezcal Margarita",
+      "id": "mezcal-margarita",
+      "name": "Mezcal Margarita",
       "menuSection": "Shaken, tall and stirred",
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 2,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -4097,7 +4068,7 @@
           "note": null
         },
         {
-          "ingredientId": "lime-juice",
+          "ingredientId": "triple-sec",
           "amount": 1,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -4105,16 +4076,8 @@
           "note": null
         },
         {
-          "ingredientId": "triple-sec",
+          "ingredientId": "lime-juice",
           "amount": 0.75,
-          "unit": "oz",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": null
-        },
-        {
-          "ingredientId": "simple-syrup",
-          "amount": 0.25,
           "unit": "oz",
           "preferredBottleIds": [],
           "alternativeIngredientIds": [],
@@ -4123,12 +4086,12 @@
       ],
       "method": "shake",
       "glass": null,
-      "garnish": "salt rim",
-      "instructions": "Shake, serve over ice, salt rim",
+      "garnish": "lime wedge",
+      "instructions": "Shake, strain over ice",
       "origin": "menu",
       "testStatus": "standard",
-      "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "sourceUrl": "https://punchdrink.com/recipes/mayahuel-mezcal-margarita/",
+      "notes": null,
       "tags": []
     },
     {
@@ -4138,7 +4101,7 @@
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
+          "ingredientId": "mezcal",
           "amount": 2,
           "unit": "oz",
           "preferredBottleIds": [],
@@ -4147,7 +4110,7 @@
         },
         {
           "ingredientId": "lime-juice",
-          "amount": 0.5,
+          "amount": 1,
           "unit": "oz",
           "preferredBottleIds": [],
           "alternativeIngredientIds": [],
@@ -4164,12 +4127,12 @@
       ],
       "method": "build",
       "glass": null,
-      "garnish": null,
-      "instructions": "Build over ice",
+      "garnish": "mint sprig",
+      "instructions": "Stir the mezcal and lime over ice, top with the ginger beer",
       "origin": "menu",
       "testStatus": "standard",
-      "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "sourceUrl": "https://www.peelwithzeal.com/mezcal-mule/",
+      "notes": null,
       "tags": []
     },
     {
@@ -4179,8 +4142,8 @@
       "servings": 1,
       "ingredients": [
         {
-          "ingredientId": "mezcal-chili",
-          "amount": 1,
+          "ingredientId": "mezcal",
+          "amount": 1.3333,
           "unit": "oz",
           "preferredBottleIds": [],
           "alternativeIngredientIds": [],
@@ -4188,7 +4151,7 @@
         },
         {
           "ingredientId": "amaro-montenegro",
-          "amount": 1,
+          "amount": 1.3333,
           "unit": "oz",
           "preferredBottleIds": [],
           "alternativeIngredientIds": [],
@@ -4197,12 +4160,12 @@
       ],
       "method": "stir",
       "glass": null,
-      "garnish": null,
-      "instructions": "Stir, serve in a small glass",
+      "garnish": "orange peel",
+      "instructions": "Stir, strain over ice, orange peel",
       "origin": "menu",
       "testStatus": "standard",
-      "sourceUrl": null,
-      "notes": "Taste the mezcal first. If it is very hot, use half mezcal and half tequila.",
+      "sourceUrl": "https://www.diffordsguide.com/cocktails/recipe/5588/m-and-m",
+      "notes": null,
       "tags": []
     },
     {
@@ -5149,89 +5112,6 @@
       "testStatus": "standard",
       "sourceUrl": "https://dishesdelish.com/mangled-frog-shot/",
       "notes": "Close match to the source, not an exact copy. Pour over the back of a spoon.",
-      "tags": []
-    },
-    {
-      "id": "clarified-mexican-chocolate-punch",
-      "name": "Clarified Mexican Chocolate Punch",
-      "menuSection": "From chat",
-      "servings": 8,
-      "ingredients": [
-        {
-          "ingredientId": "tequila-silver",
-          "amount": 10,
-          "unit": "oz",
-          "preferredBottleIds": [
-            "milagro-silver"
-          ],
-          "alternativeIngredientIds": [],
-          "note": null
-        },
-        {
-          "ingredientId": "mezcal-chili",
-          "amount": 2,
-          "unit": "oz",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": null
-        },
-        {
-          "ingredientId": "coffee-liqueur",
-          "amount": 3,
-          "unit": "oz",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": null
-        },
-        {
-          "ingredientId": "drinking-chocolate",
-          "amount": 0.5,
-          "unit": "cup",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": "Dissolve in the hot water"
-        },
-        {
-          "ingredientId": "water",
-          "amount": 6,
-          "unit": "oz",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": "Hot, for the chocolate"
-        },
-        {
-          "ingredientId": "citric-acid",
-          "amount": 1,
-          "unit": "tsp",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": "5 g"
-        },
-        {
-          "ingredientId": "water",
-          "amount": 3,
-          "unit": "oz",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": "For the citric acid"
-        },
-        {
-          "ingredientId": "whole-milk",
-          "amount": 8,
-          "unit": "oz",
-          "preferredBottleIds": [],
-          "alternativeIngredientIds": [],
-          "note": "Cold"
-        }
-      ],
-      "method": "clarify",
-      "glass": null,
-      "garnish": null,
-      "instructions": "1. Dissolve the chocolate in the hot water and the citric acid in the other 3 oz of water. Let the chocolate cool, then mix everything except the milk. Taste, and add simple syrup if it is too tart.\n2. Put the milk in a large bowl. Slowly pour the cocktail into the milk. It should curdle.\n3. Stir once gently, then refrigerate for at least an hour, or overnight.\n4. Pour slowly through a coffee filter set in a strainer. Put the cloudy first cup back through the same curds. Do not squeeze or stir them. This can take several hours.\n5. Bottle and chill. Pour 3 oz over a big ice cube, with a dash of chocolate bitters or fire tincture.",
-      "origin": "chat",
-      "testStatus": "untested",
-      "sourceUrl": null,
-      "notes": "Try a half batch first. Keeps at least a week in the fridge. Still contains dairy after straining.",
       "tags": []
     }
   ],

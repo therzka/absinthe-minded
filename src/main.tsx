@@ -5,7 +5,7 @@ import added from '../added-drinks.json';
 import original from '../bar-data.json';
 import { App } from './App';
 import { openBarStore, type BarStore } from './data';
-import type { Additions } from './domain/additions';
+import { withAdditions, type Additions } from './domain/additions';
 import { withPlainNames } from './domain/names';
 import '@fontsource/shrikhand';
 import '@fontsource-variable/karla';
@@ -20,7 +20,7 @@ const REMOVED_RECIPES = [
 
 function openLocalStore(): BarStore {
   const local = openBarStore();
-  const ready = local.seedIfNeeded(original)
+  const ready = local.seedIfNeeded(withAdditions(original, added))
     .then(() => local.addDrinks(added as Additions))
     .then(() => local.deleteRecipes(REMOVED_RECIPES));
   // Asks the browser not to clear the data when space runs low. The app still works if it says no.

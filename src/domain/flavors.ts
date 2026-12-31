@@ -15,7 +15,6 @@ const ANY = 0;
  * These are judgment calls, meant to be tuned by taste.
  */
 const PROFILES: Record<Id, Partial<Record<Flavor, number>>> = {
-  'mezcal-chili': { spicy: 0.05, smoky: 0.2 },
   absinthe: { herbal: ANY },
   vermouth: { herbal: 0.25 },
   'vermouth-sweet': { herbal: 0.25, sweet: 0.6 },

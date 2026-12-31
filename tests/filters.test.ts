@@ -42,7 +42,7 @@ describe('base spirit', () => {
     return baseSpiritsOf(find(d.recipes, id), d.ingredients);
   };
   test('groups types under their family', () => expect(spirits('mai-tai')).toEqual(['rum']));
-  test('counts every spirit in the drink', () => expect(spirits('clarified-mexican-chocolate-punch')).toEqual(['tequila', 'mezcal-chili']));
+  test('counts every spirit in the drink', () => expect(spirits('clarified-mexican-chocolate-punch')).toEqual(['tequila', 'mezcal']));
   test('a drink with no spirit is "other"', () => expect(spirits('americano')).toEqual(['other']));
   test('only offers spirits some recipe uses, with other last', () => {
     const options = baseSpiritOptions(freshSeed());
