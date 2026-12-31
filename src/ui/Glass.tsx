@@ -63,8 +63,8 @@ function garnishFor(text: string, [x, y]: readonly [number, number]): ReactNode 
   if (/peel/i.test(text)) {
     const [skin, pith] = /orange/i.test(text) ? ['#f08a1c', '#ffd9a0'] : ['#f2cf2e', '#fff3b8'];
     return (
-      // A loose twist hanging on the rim, with the pale inside showing where it turns back. Lower on tall glasses, to stay on the canvas.
-      <g transform={`translate(${x} ${Math.max(y, 26)})`}>
+      // A loose twist leaning on the rim, half in the glass and half out, with the pale inside showing where it turns back.
+      <g transform={`translate(${60 + (x - 60) * 0.62} ${Math.max(y, 18)}) rotate(32) scale(${Math.min(1.1, (x - 60) / 17)}) translate(-5 -3)`}>
         <path d="M20 -8 C20 -20 2 -18 -8 -28 C-10 -20 -10 -18 -10 -14 C-8 -8 12 -10 20 -2 Z M20 3 C20 -4 -10 2 -10 12 V22 C-8 14 20 12 20 4 Z" fill={pith} />
         <path d="M-10 -18 C-10 -6 20 -14 20 -6 V6 C20 0 -10 8 -10 -6 Z M-10 11 C-10 24 12 18 22 34 C8 32 -10 36 -10 23 Z" fill={skin} />
       </g>
@@ -102,6 +102,7 @@ export function Glass({ recipe, ingredients, large = false }: { recipe: Recipe; 
     .filter((p) => p.ml > 0);
   const total = pours.reduce((sum, p) => sum + p.ml, 0) || 1;
   const garnish = recipe.garnish ?? '';
+  const tucked = /peel/i.test(garnish) && !/slice/i.test(garnish);
   const iced = name !== 'flute' && name !== 'shot' && /\bice\b/i.test(recipe.instructions);
   const fizzy = pours.some((p) => FIZZY.has(p.id));
 
@@ -137,12 +138,14 @@ export function Glass({ recipe, ingredients, large = false }: { recipe: Recipe; 
       {/whipped cream/i.test(garnish) && (
         <path d="M24 60 Q22 44 38 46 Q42 30 56 36 Q70 30 72 46 Q86 46 82 60 Z" fill="#fff4e8" />
       )}
+      {/* The rim runs in front of a peel, so it looks like it is in the glass. */}
+      {tucked && garnishFor(garnish, shape.rim)}
       <path className="glass-line" d={shape.outline} />
       {shape.extra && <path className="glass-line" d={shape.extra} />}
       {/salt|sugar/i.test(garnish) && (
         <path className="glass-rim" d={`M${120 - shape.rim[0]} ${shape.rim[1]} H${shape.rim[0]}`} />
       )}
-      {garnishFor(garnish, shape.rim)}
+      {!tucked && garnishFor(garnish, shape.rim)}
     </svg>
   );
 }

@@ -316,7 +316,7 @@ button.stock-name strong { text-decoration: underline; text-decoration-color: va
   .recipe-hero { grid-template-columns: minmax(0, 1fr) auto; }
   .recipe-hero h1 { font-size: min(11vw, calc((100vw - 13rem) / (var(--longest, 9) * 0.62))); }
   .recipe-hero { padding-bottom: 0.75rem; }
-  .recipe-hero > .glass { width: 6rem; height: 8rem; margin-top: -2.5rem; margin-right: 3rem; }
+  .recipe-hero > .glass { width: 6rem; height: 8rem; margin-top: -2.25rem; margin-right: 3rem; }
   .hero-actions .button { flex: 1 1 auto; min-width: 0; }
   .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tile-name { font-size: min(1.75rem, calc((50vw - 2rem) / (var(--longest) * 0.67))); }
